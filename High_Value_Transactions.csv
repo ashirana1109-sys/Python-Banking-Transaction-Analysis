@@ -1,0 +1,1222 @@
+Transaction_ID,Customer_ID,Transaction_Date,Transaction_Type,Amount,Payment_Method,Branch,City,Transaction_Status,Month
+TXN00002,1180,2025-01-01 02:00:00,Transfer,88174,Net Banking,South Branch,Mumbai,Failed,January
+TXN00004,1015,2025-01-01 06:00:00,Deposit,81007,Net Banking,North Branch,Delhi,Success,January
+TXN00007,1189,2025-01-01 12:00:00,Transfer,83783,UPI,South Branch,Pune,Success,January
+TXN00010,1122,2025-01-01 18:00:00,Deposit,76528,UPI,City Branch,Delhi,Failed,January
+TXN00011,1075,2025-01-01 20:00:00,Transfer,99962,Debit Card,Main Branch,Pune,Success,January
+TXN00016,1152,2025-01-02 06:00:00,Withdrawal,91631,Debit Card,North Branch,Pune,Failed,January
+TXN00019,1053,2025-01-02 12:00:00,Withdrawal,95459,Net Banking,North Branch,Mumbai,Success,January
+TXN00022,1158,2025-01-02 18:00:00,Withdrawal,88037,UPI,North Branch,Pune,Failed,January
+TXN00024,1130,2025-01-02 22:00:00,Transfer,76402,UPI,South Branch,Mumbai,Success,January
+TXN00026,1188,2025-01-03 02:00:00,Deposit,96430,Net Banking,North Branch,Mumbai,Failed,January
+TXN00028,1161,2025-01-03 06:00:00,Deposit,75722,Debit Card,City Branch,Hyderabad,Success,January
+TXN00030,1022,2025-01-03 10:00:00,Withdrawal,82048,UPI,North Branch,Delhi,Success,January
+TXN00032,1049,2025-01-03 14:00:00,Deposit,75891,Net Banking,North Branch,Pune,Success,January
+TXN00038,1190,2025-01-04 02:00:00,Deposit,87775,Net Banking,South Branch,Delhi,Success,January
+TXN00044,1064,2025-01-04 14:00:00,Withdrawal,85601,Net Banking,Main Branch,Hyderabad,Success,January
+TXN00049,1073,2025-01-05 00:00:00,Deposit,99018,Cash,Main Branch,Pune,Success,January
+TXN00052,1132,2025-01-05 06:00:00,Transfer,81358,Credit Card,Main Branch,Pune,Success,January
+TXN00066,1008,2025-01-06 10:00:00,Withdrawal,85865,Cash,Main Branch,Mumbai,Success,January
+TXN00068,1035,2025-01-06 14:00:00,Deposit,82111,Cash,City Branch,Delhi,Success,January
+TXN00071,1050,2025-01-06 20:00:00,Withdrawal,94647,Net Banking,North Branch,Bangalore,Success,January
+TXN00075,1134,2025-01-07 04:00:00,Withdrawal,84533,Net Banking,Main Branch,Pune,Success,January
+TXN00080,1191,2025-01-07 14:00:00,Withdrawal,79386,UPI,South Branch,Delhi,Success,January
+TXN00082,1044,2025-01-07 18:00:00,Withdrawal,82624,Debit Card,Main Branch,Bangalore,Pending,January
+TXN00087,1048,2025-01-08 04:00:00,Transfer,88820,UPI,Main Branch,Hyderabad,Success,January
+TXN00093,1111,2025-01-08 16:00:00,Withdrawal,83897,Net Banking,Main Branch,Pune,Success,January
+TXN00094,1053,2025-01-08 18:00:00,Transfer,94055,Net Banking,South Branch,Hyderabad,Success,January
+TXN00095,1024,2025-01-08 20:00:00,Deposit,91241,UPI,Main Branch,Pune,Success,January
+TXN00096,1154,2025-01-08 22:00:00,Deposit,94807,Cash,North Branch,Pune,Success,January
+TXN00097,1188,2025-01-09 00:00:00,Transfer,87800,UPI,City Branch,Bangalore,Success,January
+TXN00098,1124,2025-01-09 02:00:00,Deposit,79432,UPI,North Branch,Bangalore,Success,January
+TXN00099,1041,2025-01-09 04:00:00,Withdrawal,96956,Credit Card,South Branch,Hyderabad,Success,January
+TXN00102,1045,2025-01-09 10:00:00,Transfer,89866,Net Banking,North Branch,Delhi,Success,January
+TXN00104,1089,2025-01-09 14:00:00,Transfer,92420,Debit Card,North Branch,Mumbai,Success,January
+TXN00105,1071,2025-01-09 16:00:00,Withdrawal,80241,Cash,South Branch,Mumbai,Success,January
+TXN00106,1009,2025-01-09 18:00:00,Deposit,83099,Net Banking,City Branch,Mumbai,Success,January
+TXN00113,1136,2025-01-10 08:00:00,Deposit,99767,UPI,City Branch,Bangalore,Success,January
+TXN00118,1005,2025-01-10 18:00:00,Deposit,96742,Cash,Main Branch,Pune,Success,January
+TXN00125,1033,2025-01-11 08:00:00,Transfer,85293,Debit Card,Main Branch,Hyderabad,Success,January
+TXN00128,1062,2025-01-11 14:00:00,Withdrawal,95037,Debit Card,Main Branch,Pune,Success,January
+TXN00131,1172,2025-01-11 20:00:00,Transfer,78300,UPI,City Branch,Hyderabad,Success,January
+TXN00133,1035,2025-01-12 00:00:00,Deposit,90022,Debit Card,Main Branch,Delhi,Success,January
+TXN00148,1179,2025-01-13 06:00:00,Transfer,82076,Net Banking,South Branch,Delhi,Success,January
+TXN00153,1132,2025-01-13 16:00:00,Deposit,86853,Cash,South Branch,Pune,Success,January
+TXN00154,1151,2025-01-13 18:00:00,Deposit,78125,UPI,North Branch,Pune,Success,January
+TXN00157,1029,2025-01-14 00:00:00,Deposit,87007,UPI,South Branch,Bangalore,Success,January
+TXN00164,1028,2025-01-14 14:00:00,Deposit,76030,Cash,North Branch,Delhi,Pending,January
+TXN00171,1028,2025-01-15 04:00:00,Transfer,93948,Net Banking,North Branch,Pune,Success,January
+TXN00173,1108,2025-01-15 08:00:00,Deposit,89021,Credit Card,Main Branch,Bangalore,Success,January
+TXN00180,1092,2025-01-15 22:00:00,Withdrawal,85284,Credit Card,Main Branch,Bangalore,Success,January
+TXN00197,1172,2025-01-17 08:00:00,Deposit,77324,UPI,Main Branch,Pune,Success,January
+TXN00200,1118,2025-01-17 14:00:00,Transfer,99116,Net Banking,North Branch,Bangalore,Failed,January
+TXN00209,1039,2025-01-18 08:00:00,Transfer,82290,Cash,City Branch,Delhi,Success,January
+TXN00211,1131,2025-01-18 12:00:00,Transfer,95118,Cash,North Branch,Delhi,Success,January
+TXN00216,1081,2025-01-18 22:00:00,Deposit,79568,Debit Card,South Branch,Hyderabad,Success,January
+TXN00218,1113,2025-01-19 02:00:00,Transfer,90815,Debit Card,South Branch,Mumbai,Success,January
+TXN00228,1172,2025-01-19 22:00:00,Withdrawal,93900,Cash,Main Branch,Bangalore,Success,January
+TXN00230,1198,2025-01-20 02:00:00,Withdrawal,88011,UPI,City Branch,Delhi,Success,January
+TXN00231,1160,2025-01-20 04:00:00,Deposit,88247,Net Banking,Main Branch,Pune,Success,January
+TXN00236,1145,2025-01-20 14:00:00,Transfer,78213,Credit Card,North Branch,Mumbai,Success,January
+TXN00237,1038,2025-01-20 16:00:00,Transfer,96731,Debit Card,South Branch,Bangalore,Success,January
+TXN00238,1024,2025-01-20 18:00:00,Deposit,86884,Debit Card,City Branch,Delhi,Success,January
+TXN00241,1098,2025-01-21 00:00:00,Deposit,97527,Cash,Main Branch,Hyderabad,Success,January
+TXN00246,1124,2025-01-21 10:00:00,Transfer,96751,Cash,North Branch,Pune,Success,January
+TXN00247,1187,2025-01-21 12:00:00,Deposit,85495,Debit Card,South Branch,Bangalore,Success,January
+TXN00252,1187,2025-01-21 22:00:00,Withdrawal,85383,Debit Card,South Branch,Mumbai,Success,January
+TXN00254,1147,2025-01-22 02:00:00,Withdrawal,77614,Cash,City Branch,Hyderabad,Success,January
+TXN00255,1090,2025-01-22 04:00:00,Withdrawal,90235,Net Banking,Main Branch,Delhi,Success,January
+TXN00259,1096,2025-01-22 12:00:00,Withdrawal,83251,Cash,Main Branch,Bangalore,Success,January
+TXN00261,1052,2025-01-22 16:00:00,Deposit,95667,Net Banking,City Branch,Pune,Success,January
+TXN00265,1039,2025-01-23 00:00:00,Withdrawal,99350,Credit Card,Main Branch,Hyderabad,Success,January
+TXN00274,1042,2025-01-23 18:00:00,Transfer,99712,UPI,City Branch,Mumbai,Failed,January
+TXN00281,1113,2025-01-24 08:00:00,Withdrawal,85953,Debit Card,Main Branch,Hyderabad,Success,January
+TXN00283,1129,2025-01-24 12:00:00,Transfer,76675,Credit Card,South Branch,Mumbai,Success,January
+TXN00284,1048,2025-01-24 14:00:00,Transfer,94733,Credit Card,North Branch,Delhi,Success,January
+TXN00289,1009,2025-01-25 00:00:00,Deposit,88797,Net Banking,South Branch,Hyderabad,Success,January
+TXN00291,1147,2025-01-25 04:00:00,Deposit,80820,UPI,Main Branch,Pune,Success,January
+TXN00293,1131,2025-01-25 08:00:00,Withdrawal,78299,Net Banking,City Branch,Bangalore,Success,January
+TXN00296,1054,2025-01-25 14:00:00,Transfer,82327,Debit Card,North Branch,Bangalore,Success,January
+TXN00302,1113,2025-01-26 02:00:00,Transfer,95972,Debit Card,North Branch,Delhi,Failed,January
+TXN00303,1200,2025-01-26 04:00:00,Transfer,88748,Credit Card,City Branch,Delhi,Success,January
+TXN00310,1153,2025-01-26 18:00:00,Deposit,98508,Credit Card,North Branch,Mumbai,Success,January
+TXN00315,1082,2025-01-27 04:00:00,Deposit,82893,Debit Card,North Branch,Bangalore,Success,January
+TXN00324,1142,2025-01-27 22:00:00,Withdrawal,93290,Net Banking,Main Branch,Pune,Success,January
+TXN00326,1048,2025-01-28 02:00:00,Transfer,99187,Cash,City Branch,Bangalore,Pending,January
+TXN00327,1148,2025-01-28 04:00:00,Deposit,87012,UPI,North Branch,Delhi,Success,January
+TXN00333,1128,2025-01-28 16:00:00,Transfer,95037,Credit Card,South Branch,Bangalore,Success,January
+TXN00334,1033,2025-01-28 18:00:00,Deposit,76449,Cash,South Branch,Hyderabad,Success,January
+TXN00346,1027,2025-01-29 18:00:00,Deposit,97275,Net Banking,North Branch,Pune,Success,January
+TXN00349,1030,2025-01-30 00:00:00,Transfer,94344,Cash,North Branch,Delhi,Success,January
+TXN00350,1097,2025-01-30 02:00:00,Transfer,77500,Debit Card,South Branch,Delhi,Success,January
+TXN00356,1048,2025-01-30 14:00:00,Transfer,99894,Net Banking,North Branch,Pune,Success,January
+TXN00362,1017,2025-01-31 02:00:00,Transfer,84460,Net Banking,City Branch,Pune,Success,January
+TXN00367,1006,2025-01-31 12:00:00,Transfer,79564,Credit Card,Main Branch,Bangalore,Pending,January
+TXN00368,1099,2025-01-31 14:00:00,Withdrawal,75357,Cash,Main Branch,Pune,Success,January
+TXN00369,1124,2025-01-31 16:00:00,Withdrawal,76793,Cash,City Branch,Bangalore,Success,January
+TXN00379,1191,2025-02-01 12:00:00,Deposit,81882,Debit Card,South Branch,Delhi,Success,February
+TXN00385,1025,2025-02-02 00:00:00,Transfer,87958,Credit Card,Main Branch,Delhi,Success,February
+TXN00386,1054,2025-02-02 02:00:00,Transfer,84767,UPI,Main Branch,Delhi,Success,February
+TXN00389,1104,2025-02-02 08:00:00,Withdrawal,80965,Net Banking,North Branch,Bangalore,Success,February
+TXN00391,1024,2025-02-02 12:00:00,Transfer,86129,Credit Card,South Branch,Pune,Success,February
+TXN00393,1032,2025-02-02 16:00:00,Transfer,87559,UPI,Main Branch,Mumbai,Failed,February
+TXN00396,1151,2025-02-02 22:00:00,Withdrawal,75371,UPI,City Branch,Bangalore,Success,February
+TXN00403,1161,2025-02-03 12:00:00,Transfer,93235,Cash,North Branch,Delhi,Success,February
+TXN00408,1170,2025-02-03 22:00:00,Withdrawal,95157,Credit Card,City Branch,Mumbai,Success,February
+TXN00414,1013,2025-02-04 10:00:00,Deposit,89252,Credit Card,Main Branch,Delhi,Success,February
+TXN00416,1135,2025-02-04 14:00:00,Transfer,76775,UPI,Main Branch,Bangalore,Success,February
+TXN00417,1057,2025-02-04 16:00:00,Transfer,97696,Debit Card,North Branch,Bangalore,Success,February
+TXN00419,1173,2025-02-04 20:00:00,Withdrawal,93421,Debit Card,City Branch,Mumbai,Success,February
+TXN00420,1020,2025-02-04 22:00:00,Transfer,81338,Credit Card,City Branch,Mumbai,Success,February
+TXN00421,1065,2025-02-05 00:00:00,Transfer,94853,Cash,Main Branch,Mumbai,Failed,February
+TXN00427,1092,2025-02-05 12:00:00,Transfer,92576,Cash,Main Branch,Mumbai,Success,February
+TXN00430,1032,2025-02-05 18:00:00,Withdrawal,75703,Net Banking,Main Branch,Bangalore,Success,February
+TXN00433,1051,2025-02-06 00:00:00,Transfer,79460,Net Banking,North Branch,Delhi,Success,February
+TXN00436,1063,2025-02-06 06:00:00,Deposit,98943,Net Banking,City Branch,Mumbai,Success,February
+TXN00439,1150,2025-02-06 12:00:00,Withdrawal,94926,Net Banking,North Branch,Delhi,Success,February
+TXN00440,1058,2025-02-06 14:00:00,Withdrawal,81652,Debit Card,Main Branch,Pune,Success,February
+TXN00441,1058,2025-02-06 16:00:00,Transfer,97748,Cash,City Branch,Bangalore,Failed,February
+TXN00442,1086,2025-02-06 18:00:00,Deposit,94149,Cash,North Branch,Pune,Success,February
+TXN00449,1188,2025-02-07 08:00:00,Transfer,83636,Credit Card,Main Branch,Bangalore,Success,February
+TXN00451,1008,2025-02-07 12:00:00,Transfer,78445,Net Banking,North Branch,Bangalore,Success,February
+TXN00452,1053,2025-02-07 14:00:00,Transfer,80491,Net Banking,City Branch,Delhi,Success,February
+TXN00453,1060,2025-02-07 16:00:00,Withdrawal,95024,Cash,Main Branch,Mumbai,Success,February
+TXN00460,1116,2025-02-08 06:00:00,Deposit,94254,Credit Card,South Branch,Delhi,Success,February
+TXN00465,1168,2025-02-08 16:00:00,Withdrawal,93576,Net Banking,City Branch,Pune,Success,February
+TXN00469,1114,2025-02-09 00:00:00,Transfer,82909,Credit Card,South Branch,Hyderabad,Success,February
+TXN00471,1106,2025-02-09 04:00:00,Deposit,77286,UPI,South Branch,Bangalore,Success,February
+TXN00478,1092,2025-02-09 18:00:00,Transfer,85369,UPI,North Branch,Bangalore,Success,February
+TXN00481,1090,2025-02-10 00:00:00,Transfer,82369,Credit Card,City Branch,Pune,Success,February
+TXN00483,1062,2025-02-10 04:00:00,Transfer,91779,Debit Card,South Branch,Delhi,Success,February
+TXN00491,1001,2025-02-10 20:00:00,Withdrawal,88048,Net Banking,City Branch,Mumbai,Success,February
+TXN00492,1034,2025-02-10 22:00:00,Deposit,89714,Credit Card,Main Branch,Mumbai,Success,February
+TXN00493,1096,2025-02-11 00:00:00,Transfer,88216,Credit Card,North Branch,Hyderabad,Success,February
+TXN00503,1191,2025-02-11 20:00:00,Deposit,90510,Net Banking,South Branch,Pune,Success,February
+TXN00508,1076,2025-02-12 06:00:00,Withdrawal,81820,Cash,North Branch,Bangalore,Success,February
+TXN00509,1154,2025-02-12 08:00:00,Deposit,96533,Cash,City Branch,Delhi,Success,February
+TXN00512,1086,2025-02-12 14:00:00,Transfer,87293,Credit Card,South Branch,Hyderabad,Success,February
+TXN00513,1185,2025-02-12 16:00:00,Withdrawal,75777,Debit Card,South Branch,Hyderabad,Success,February
+TXN00514,1029,2025-02-12 18:00:00,Withdrawal,85292,Credit Card,City Branch,Hyderabad,Success,February
+TXN00515,1069,2025-02-12 20:00:00,Transfer,87254,Credit Card,Main Branch,Mumbai,Pending,February
+TXN00516,1047,2025-02-12 22:00:00,Withdrawal,77570,Credit Card,Main Branch,Mumbai,Success,February
+TXN00517,1094,2025-02-13 00:00:00,Withdrawal,88922,Net Banking,South Branch,Mumbai,Failed,February
+TXN00521,1176,2025-02-13 08:00:00,Withdrawal,81841,Net Banking,Main Branch,Bangalore,Success,February
+TXN00526,1101,2025-02-13 18:00:00,Withdrawal,91594,Net Banking,Main Branch,Mumbai,Success,February
+TXN00529,1069,2025-02-14 00:00:00,Transfer,97108,Cash,South Branch,Delhi,Success,February
+TXN00532,1180,2025-02-14 06:00:00,Withdrawal,88640,Cash,City Branch,Hyderabad,Success,February
+TXN00542,1080,2025-02-15 02:00:00,Withdrawal,88322,Cash,City Branch,Bangalore,Success,February
+TXN00547,1152,2025-02-15 12:00:00,Withdrawal,84090,Credit Card,South Branch,Mumbai,Success,February
+TXN00548,1140,2025-02-15 14:00:00,Withdrawal,78994,Debit Card,South Branch,Pune,Failed,February
+TXN00555,1179,2025-02-16 04:00:00,Withdrawal,89606,Cash,Main Branch,Bangalore,Success,February
+TXN00557,1101,2025-02-16 08:00:00,Withdrawal,84866,Credit Card,North Branch,Bangalore,Success,February
+TXN00561,1161,2025-02-16 16:00:00,Deposit,92741,Net Banking,City Branch,Delhi,Failed,February
+TXN00570,1046,2025-02-17 10:00:00,Deposit,92364,Cash,City Branch,Delhi,Success,February
+TXN00573,1081,2025-02-17 16:00:00,Withdrawal,82349,Net Banking,North Branch,Delhi,Success,February
+TXN00577,1154,2025-02-18 00:00:00,Transfer,84205,Net Banking,Main Branch,Pune,Success,February
+TXN00590,1021,2025-02-19 02:00:00,Transfer,96594,Debit Card,South Branch,Mumbai,Failed,February
+TXN00596,1177,2025-02-19 14:00:00,Withdrawal,93411,UPI,Main Branch,Bangalore,Success,February
+TXN00598,1036,2025-02-19 18:00:00,Transfer,91649,Cash,North Branch,Delhi,Success,February
+TXN00599,1096,2025-02-19 20:00:00,Deposit,93564,UPI,Main Branch,Pune,Pending,February
+TXN00607,1013,2025-02-20 12:00:00,Deposit,95796,UPI,City Branch,Bangalore,Success,February
+TXN00611,1030,2025-02-20 20:00:00,Deposit,78422,Net Banking,City Branch,Pune,Success,February
+TXN00615,1084,2025-02-21 04:00:00,Deposit,81967,Cash,South Branch,Hyderabad,Success,February
+TXN00617,1086,2025-02-21 08:00:00,Withdrawal,88131,Cash,South Branch,Delhi,Success,February
+TXN00621,1177,2025-02-21 16:00:00,Deposit,93393,Debit Card,South Branch,Delhi,Success,February
+TXN00625,1147,2025-02-22 00:00:00,Transfer,94219,Debit Card,City Branch,Hyderabad,Pending,February
+TXN00626,1076,2025-02-22 02:00:00,Withdrawal,87186,Cash,City Branch,Pune,Failed,February
+TXN00629,1028,2025-02-22 08:00:00,Transfer,81854,Debit Card,North Branch,Pune,Success,February
+TXN00635,1117,2025-02-22 20:00:00,Deposit,88814,Cash,North Branch,Mumbai,Success,February
+TXN00637,1099,2025-02-23 00:00:00,Transfer,88544,UPI,Main Branch,Bangalore,Success,February
+TXN00640,1180,2025-02-23 06:00:00,Withdrawal,98220,Credit Card,South Branch,Delhi,Success,February
+TXN00645,1057,2025-02-23 16:00:00,Transfer,81471,Cash,Main Branch,Delhi,Success,February
+TXN00646,1039,2025-02-23 18:00:00,Deposit,84893,Credit Card,North Branch,Mumbai,Success,February
+TXN00648,1181,2025-02-23 22:00:00,Transfer,96443,UPI,City Branch,Mumbai,Success,February
+TXN00649,1042,2025-02-24 00:00:00,Deposit,96054,Net Banking,Main Branch,Hyderabad,Success,February
+TXN00655,1163,2025-02-24 12:00:00,Deposit,75233,Cash,North Branch,Delhi,Success,February
+TXN00663,1007,2025-02-25 04:00:00,Deposit,84980,Net Banking,North Branch,Mumbai,Success,February
+TXN00667,1170,2025-02-25 12:00:00,Withdrawal,76833,Cash,City Branch,Delhi,Success,February
+TXN00668,1137,2025-02-25 14:00:00,Deposit,78686,UPI,North Branch,Delhi,Success,February
+TXN00673,1005,2025-02-26 00:00:00,Deposit,79171,Cash,North Branch,Mumbai,Success,February
+TXN00678,1136,2025-02-26 10:00:00,Withdrawal,97395,UPI,Main Branch,Bangalore,Success,February
+TXN00687,1070,2025-02-27 04:00:00,Deposit,87666,Debit Card,North Branch,Pune,Success,February
+TXN00690,1189,2025-02-27 10:00:00,Deposit,75642,Cash,Main Branch,Delhi,Success,February
+TXN00692,1182,2025-02-27 14:00:00,Deposit,87602,Credit Card,City Branch,Bangalore,Pending,February
+TXN00693,1167,2025-02-27 16:00:00,Transfer,93482,Net Banking,North Branch,Pune,Success,February
+TXN00694,1091,2025-02-27 18:00:00,Withdrawal,87410,UPI,South Branch,Hyderabad,Success,February
+TXN00700,1173,2025-02-28 06:00:00,Transfer,82961,UPI,North Branch,Mumbai,Success,February
+TXN00702,1126,2025-02-28 10:00:00,Withdrawal,84316,Net Banking,North Branch,Mumbai,Success,February
+TXN00706,1061,2025-02-28 18:00:00,Withdrawal,88320,Debit Card,South Branch,Pune,Success,February
+TXN00711,1131,2025-03-01 04:00:00,Deposit,97467,UPI,City Branch,Bangalore,Failed,March
+TXN00715,1113,2025-03-01 12:00:00,Transfer,98436,Cash,North Branch,Pune,Failed,March
+TXN00717,1056,2025-03-01 16:00:00,Withdrawal,80044,Net Banking,North Branch,Hyderabad,Success,March
+TXN00723,1044,2025-03-02 04:00:00,Deposit,99947,UPI,North Branch,Delhi,Success,March
+TXN00724,1173,2025-03-02 06:00:00,Deposit,98675,Net Banking,North Branch,Delhi,Success,March
+TXN00728,1047,2025-03-02 14:00:00,Transfer,77216,Net Banking,South Branch,Hyderabad,Success,March
+TXN00729,1149,2025-03-02 16:00:00,Transfer,87922,UPI,North Branch,Hyderabad,Success,March
+TXN00731,1118,2025-03-02 20:00:00,Deposit,84729,Net Banking,North Branch,Pune,Success,March
+TXN00747,1144,2025-03-04 04:00:00,Transfer,86248,Cash,City Branch,Pune,Success,March
+TXN00754,1152,2025-03-04 18:00:00,Deposit,80858,Cash,City Branch,Mumbai,Success,March
+TXN00756,1117,2025-03-04 22:00:00,Withdrawal,85249,Cash,North Branch,Delhi,Success,March
+TXN00762,1136,2025-03-05 10:00:00,Transfer,89210,Debit Card,City Branch,Mumbai,Failed,March
+TXN00763,1186,2025-03-05 12:00:00,Withdrawal,92538,Credit Card,North Branch,Bangalore,Success,March
+TXN00766,1028,2025-03-05 18:00:00,Transfer,77299,UPI,South Branch,Mumbai,Success,March
+TXN00771,1191,2025-03-06 04:00:00,Transfer,87958,UPI,City Branch,Pune,Success,March
+TXN00776,1046,2025-03-06 14:00:00,Transfer,89892,Credit Card,North Branch,Delhi,Success,March
+TXN00778,1134,2025-03-06 18:00:00,Withdrawal,76950,UPI,South Branch,Hyderabad,Success,March
+TXN00781,1197,2025-03-07 00:00:00,Withdrawal,81818,Cash,Main Branch,Hyderabad,Success,March
+TXN00788,1109,2025-03-07 14:00:00,Deposit,87894,Debit Card,North Branch,Bangalore,Success,March
+TXN00789,1005,2025-03-07 16:00:00,Transfer,93923,Net Banking,North Branch,Hyderabad,Success,March
+TXN00794,1146,2025-03-08 02:00:00,Deposit,91600,Credit Card,North Branch,Mumbai,Success,March
+TXN00795,1177,2025-03-08 04:00:00,Transfer,88527,Net Banking,North Branch,Pune,Success,March
+TXN00799,1063,2025-03-08 12:00:00,Transfer,79522,Cash,Main Branch,Bangalore,Success,March
+TXN00800,1086,2025-03-08 14:00:00,Withdrawal,85943,Net Banking,City Branch,Bangalore,Failed,March
+TXN00804,1161,2025-03-08 22:00:00,Withdrawal,87459,Net Banking,Main Branch,Hyderabad,Success,March
+TXN00809,1149,2025-03-09 08:00:00,Transfer,81506,Cash,City Branch,Hyderabad,Success,March
+TXN00814,1133,2025-03-09 18:00:00,Withdrawal,75108,Credit Card,City Branch,Pune,Success,March
+TXN00815,1102,2025-03-09 20:00:00,Deposit,94588,Debit Card,South Branch,Mumbai,Success,March
+TXN00816,1003,2025-03-09 22:00:00,Deposit,75691,Credit Card,South Branch,Mumbai,Success,March
+TXN00817,1181,2025-03-10 00:00:00,Transfer,95144,Net Banking,City Branch,Delhi,Success,March
+TXN00823,1085,2025-03-10 12:00:00,Withdrawal,85697,Credit Card,North Branch,Mumbai,Success,March
+TXN00824,1078,2025-03-10 14:00:00,Deposit,88307,UPI,South Branch,Delhi,Success,March
+TXN00840,1162,2025-03-11 22:00:00,Withdrawal,77298,Cash,City Branch,Pune,Success,March
+TXN00856,1142,2025-03-13 06:00:00,Deposit,86690,Credit Card,City Branch,Pune,Success,March
+TXN00859,1179,2025-03-13 12:00:00,Withdrawal,76221,UPI,City Branch,Bangalore,Success,March
+TXN00864,1050,2025-03-13 22:00:00,Transfer,99423,Credit Card,South Branch,Delhi,Success,March
+TXN00867,1030,2025-03-14 04:00:00,Withdrawal,83446,Credit Card,North Branch,Hyderabad,Success,March
+TXN00876,1106,2025-03-14 22:00:00,Deposit,94892,Credit Card,North Branch,Bangalore,Success,March
+TXN00878,1081,2025-03-15 02:00:00,Transfer,98019,UPI,Main Branch,Delhi,Pending,March
+TXN00881,1132,2025-03-15 08:00:00,Withdrawal,79298,Credit Card,South Branch,Bangalore,Success,March
+TXN00887,1084,2025-03-15 20:00:00,Withdrawal,89397,UPI,Main Branch,Bangalore,Success,March
+TXN00896,1111,2025-03-16 14:00:00,Deposit,76953,Cash,North Branch,Mumbai,Success,March
+TXN00899,1080,2025-03-16 20:00:00,Deposit,91370,UPI,South Branch,Delhi,Success,March
+TXN00903,1008,2025-03-17 04:00:00,Deposit,86368,UPI,South Branch,Hyderabad,Success,March
+TXN00904,1132,2025-03-17 06:00:00,Deposit,86410,Cash,South Branch,Delhi,Failed,March
+TXN00905,1104,2025-03-17 08:00:00,Deposit,88831,UPI,North Branch,Hyderabad,Failed,March
+TXN00908,1025,2025-03-17 14:00:00,Deposit,87893,Cash,Main Branch,Hyderabad,Success,March
+TXN00911,1195,2025-03-17 20:00:00,Transfer,78024,Credit Card,City Branch,Delhi,Success,March
+TXN00914,1160,2025-03-18 02:00:00,Deposit,97191,Cash,North Branch,Bangalore,Success,March
+TXN00915,1178,2025-03-18 04:00:00,Transfer,83794,Debit Card,City Branch,Delhi,Success,March
+TXN00918,1051,2025-03-18 10:00:00,Deposit,96736,Net Banking,Main Branch,Delhi,Success,March
+TXN00919,1147,2025-03-18 12:00:00,Withdrawal,81786,Credit Card,North Branch,Hyderabad,Success,March
+TXN00920,1021,2025-03-18 14:00:00,Withdrawal,98850,Cash,Main Branch,Pune,Success,March
+TXN00921,1005,2025-03-18 16:00:00,Withdrawal,98512,Cash,South Branch,Hyderabad,Failed,March
+TXN00928,1001,2025-03-19 06:00:00,Withdrawal,86557,Cash,North Branch,Hyderabad,Success,March
+TXN00939,1026,2025-03-20 04:00:00,Deposit,97981,UPI,Main Branch,Delhi,Success,March
+TXN00940,1047,2025-03-20 06:00:00,Transfer,79531,Net Banking,City Branch,Delhi,Success,March
+TXN00945,1063,2025-03-20 16:00:00,Transfer,97667,Cash,City Branch,Pune,Success,March
+TXN00952,1008,2025-03-21 06:00:00,Transfer,79746,Credit Card,Main Branch,Hyderabad,Success,March
+TXN00956,1047,2025-03-21 14:00:00,Withdrawal,86813,Debit Card,North Branch,Bangalore,Success,March
+TXN00965,1014,2025-03-22 08:00:00,Withdrawal,83206,UPI,Main Branch,Hyderabad,Success,March
+TXN00972,1151,2025-03-22 22:00:00,Transfer,87222,Debit Card,North Branch,Delhi,Failed,March
+TXN00976,1115,2025-03-23 06:00:00,Deposit,98521,Net Banking,North Branch,Pune,Success,March
+TXN01001,1168,2025-03-25 08:00:00,Transfer,81181,Credit Card,North Branch,Pune,Success,March
+TXN01005,1169,2025-03-25 16:00:00,Transfer,91311,Debit Card,Main Branch,Bangalore,Failed,March
+TXN01007,1006,2025-03-25 20:00:00,Transfer,90998,Net Banking,North Branch,Pune,Success,March
+TXN01014,1109,2025-03-26 10:00:00,Deposit,75007,Debit Card,City Branch,Delhi,Success,March
+TXN01016,1121,2025-03-26 14:00:00,Transfer,92635,Credit Card,City Branch,Hyderabad,Success,March
+TXN01018,1181,2025-03-26 18:00:00,Withdrawal,78415,Cash,South Branch,Hyderabad,Success,March
+TXN01030,1095,2025-03-27 18:00:00,Withdrawal,96678,Net Banking,South Branch,Bangalore,Success,March
+TXN01042,1004,2025-03-28 18:00:00,Transfer,83737,Cash,South Branch,Mumbai,Success,March
+TXN01044,1134,2025-03-28 22:00:00,Withdrawal,87328,Net Banking,City Branch,Mumbai,Failed,March
+TXN01046,1113,2025-03-29 02:00:00,Transfer,82890,UPI,North Branch,Bangalore,Success,March
+TXN01047,1094,2025-03-29 04:00:00,Transfer,80870,UPI,City Branch,Bangalore,Success,March
+TXN01053,1136,2025-03-29 16:00:00,Withdrawal,90482,Debit Card,Main Branch,Hyderabad,Pending,March
+TXN01058,1133,2025-03-30 02:00:00,Deposit,80957,Net Banking,South Branch,Hyderabad,Success,March
+TXN01059,1070,2025-03-30 04:00:00,Deposit,78282,Debit Card,Main Branch,Bangalore,Success,March
+TXN01065,1113,2025-03-30 16:00:00,Transfer,82906,Credit Card,North Branch,Pune,Pending,March
+TXN01067,1047,2025-03-30 20:00:00,Withdrawal,87338,Credit Card,South Branch,Bangalore,Pending,March
+TXN01072,1038,2025-03-31 06:00:00,Deposit,77371,Net Banking,North Branch,Bangalore,Success,March
+TXN01074,1126,2025-03-31 10:00:00,Withdrawal,96348,Net Banking,North Branch,Hyderabad,Success,March
+TXN01075,1139,2025-03-31 12:00:00,Withdrawal,82315,Net Banking,South Branch,Delhi,Success,March
+TXN01077,1077,2025-03-31 16:00:00,Transfer,82700,Debit Card,North Branch,Pune,Success,March
+TXN01078,1003,2025-03-31 18:00:00,Withdrawal,96199,Debit Card,North Branch,Hyderabad,Success,March
+TXN01080,1134,2025-03-31 22:00:00,Deposit,98728,Debit Card,Main Branch,Hyderabad,Success,March
+TXN01082,1010,2025-04-01 02:00:00,Withdrawal,92503,Debit Card,South Branch,Pune,Success,April
+TXN01084,1151,2025-04-01 06:00:00,Transfer,99390,UPI,Main Branch,Delhi,Success,April
+TXN01085,1138,2025-04-01 08:00:00,Transfer,85138,Cash,South Branch,Mumbai,Success,April
+TXN01098,1143,2025-04-02 10:00:00,Withdrawal,79572,Net Banking,North Branch,Delhi,Success,April
+TXN01101,1163,2025-04-02 16:00:00,Transfer,78197,Net Banking,Main Branch,Delhi,Success,April
+TXN01103,1095,2025-04-02 20:00:00,Deposit,96260,UPI,Main Branch,Delhi,Failed,April
+TXN01105,1069,2025-04-03 00:00:00,Withdrawal,78047,Cash,North Branch,Bangalore,Pending,April
+TXN01106,1062,2025-04-03 02:00:00,Transfer,85101,UPI,South Branch,Bangalore,Success,April
+TXN01108,1178,2025-04-03 06:00:00,Transfer,96898,Debit Card,Main Branch,Mumbai,Success,April
+TXN01109,1078,2025-04-03 08:00:00,Withdrawal,95999,UPI,North Branch,Pune,Success,April
+TXN01113,1162,2025-04-03 16:00:00,Transfer,84953,Net Banking,Main Branch,Pune,Success,April
+TXN01115,1035,2025-04-03 20:00:00,Deposit,79164,Debit Card,North Branch,Delhi,Success,April
+TXN01120,1060,2025-04-04 06:00:00,Transfer,80979,Net Banking,North Branch,Bangalore,Failed,April
+TXN01125,1105,2025-04-04 16:00:00,Deposit,81160,Debit Card,South Branch,Bangalore,Success,April
+TXN01136,1062,2025-04-05 14:00:00,Withdrawal,80718,Debit Card,South Branch,Delhi,Pending,April
+TXN01137,1132,2025-04-05 16:00:00,Transfer,96313,Credit Card,Main Branch,Hyderabad,Failed,April
+TXN01144,1039,2025-04-06 06:00:00,Withdrawal,79515,Net Banking,Main Branch,Pune,Success,April
+TXN01145,1104,2025-04-06 08:00:00,Transfer,78653,Net Banking,Main Branch,Bangalore,Failed,April
+TXN01147,1032,2025-04-06 12:00:00,Transfer,84600,Debit Card,Main Branch,Mumbai,Success,April
+TXN01148,1179,2025-04-06 14:00:00,Deposit,94448,UPI,City Branch,Mumbai,Success,April
+TXN01156,1145,2025-04-07 06:00:00,Withdrawal,91961,Cash,South Branch,Mumbai,Success,April
+TXN01158,1053,2025-04-07 10:00:00,Withdrawal,98178,Credit Card,North Branch,Pune,Success,April
+TXN01160,1104,2025-04-07 14:00:00,Withdrawal,96018,UPI,City Branch,Pune,Success,April
+TXN01164,1198,2025-04-07 22:00:00,Transfer,90851,Debit Card,North Branch,Hyderabad,Success,April
+TXN01168,1179,2025-04-08 06:00:00,Transfer,78727,UPI,Main Branch,Bangalore,Success,April
+TXN01170,1042,2025-04-08 10:00:00,Withdrawal,95395,Credit Card,Main Branch,Pune,Success,April
+TXN01175,1033,2025-04-08 20:00:00,Withdrawal,80820,UPI,Main Branch,Pune,Failed,April
+TXN01179,1038,2025-04-09 04:00:00,Withdrawal,97776,Net Banking,City Branch,Delhi,Success,April
+TXN01180,1185,2025-04-09 06:00:00,Withdrawal,98660,UPI,North Branch,Delhi,Success,April
+TXN01185,1196,2025-04-09 16:00:00,Transfer,78333,Net Banking,City Branch,Bangalore,Success,April
+TXN01187,1066,2025-04-09 20:00:00,Transfer,97343,Cash,Main Branch,Bangalore,Success,April
+TXN01188,1010,2025-04-09 22:00:00,Transfer,91652,UPI,City Branch,Mumbai,Success,April
+TXN01192,1097,2025-04-10 06:00:00,Deposit,89620,Net Banking,North Branch,Mumbai,Success,April
+TXN01197,1047,2025-04-10 16:00:00,Deposit,96424,Cash,North Branch,Pune,Success,April
+TXN01199,1180,2025-04-10 20:00:00,Deposit,92259,Credit Card,South Branch,Delhi,Pending,April
+TXN01201,1015,2025-04-11 00:00:00,Withdrawal,87740,Cash,Main Branch,Delhi,Success,April
+TXN01209,1173,2025-04-11 16:00:00,Withdrawal,83702,Net Banking,North Branch,Mumbai,Success,April
+TXN01211,1155,2025-04-11 20:00:00,Deposit,98382,UPI,City Branch,Bangalore,Success,April
+TXN01218,1027,2025-04-12 10:00:00,Withdrawal,79903,Cash,North Branch,Pune,Success,April
+TXN01219,1069,2025-04-12 12:00:00,Transfer,75217,Cash,City Branch,Mumbai,Success,April
+TXN01222,1074,2025-04-12 18:00:00,Deposit,75412,Cash,South Branch,Delhi,Failed,April
+TXN01223,1104,2025-04-12 20:00:00,Deposit,87583,Net Banking,City Branch,Mumbai,Success,April
+TXN01229,1090,2025-04-13 08:00:00,Transfer,82996,Credit Card,City Branch,Hyderabad,Success,April
+TXN01241,1068,2025-04-14 08:00:00,Transfer,78661,Cash,City Branch,Pune,Success,April
+TXN01245,1072,2025-04-14 16:00:00,Withdrawal,95807,Credit Card,Main Branch,Delhi,Success,April
+TXN01247,1106,2025-04-14 20:00:00,Deposit,81778,Cash,City Branch,Mumbai,Success,April
+TXN01249,1031,2025-04-15 00:00:00,Transfer,94102,UPI,North Branch,Delhi,Success,April
+TXN01253,1029,2025-04-15 08:00:00,Transfer,95005,UPI,Main Branch,Delhi,Failed,April
+TXN01255,1041,2025-04-15 12:00:00,Deposit,91454,Cash,City Branch,Pune,Success,April
+TXN01256,1011,2025-04-15 14:00:00,Deposit,75887,Credit Card,Main Branch,Hyderabad,Success,April
+TXN01258,1001,2025-04-15 18:00:00,Withdrawal,77314,Debit Card,South Branch,Pune,Success,April
+TXN01260,1101,2025-04-15 22:00:00,Transfer,95308,Credit Card,City Branch,Delhi,Success,April
+TXN01263,1110,2025-04-16 04:00:00,Deposit,85920,Debit Card,City Branch,Mumbai,Success,April
+TXN01266,1057,2025-04-16 10:00:00,Deposit,79405,Credit Card,Main Branch,Hyderabad,Failed,April
+TXN01269,1182,2025-04-16 16:00:00,Withdrawal,89959,Credit Card,Main Branch,Delhi,Success,April
+TXN01275,1175,2025-04-17 04:00:00,Withdrawal,77879,Cash,North Branch,Hyderabad,Success,April
+TXN01285,1025,2025-04-18 00:00:00,Deposit,89593,UPI,North Branch,Hyderabad,Success,April
+TXN01287,1075,2025-04-18 04:00:00,Transfer,82899,UPI,City Branch,Hyderabad,Success,April
+TXN01291,1162,2025-04-18 12:00:00,Deposit,78567,Cash,City Branch,Hyderabad,Success,April
+TXN01293,1017,2025-04-18 16:00:00,Transfer,90168,Cash,City Branch,Delhi,Success,April
+TXN01302,1199,2025-04-19 10:00:00,Withdrawal,84516,Net Banking,Main Branch,Delhi,Failed,April
+TXN01304,1198,2025-04-19 14:00:00,Withdrawal,97223,UPI,Main Branch,Hyderabad,Pending,April
+TXN01306,1161,2025-04-19 18:00:00,Deposit,91656,UPI,South Branch,Pune,Success,April
+TXN01308,1029,2025-04-19 22:00:00,Transfer,88843,Cash,North Branch,Delhi,Success,April
+TXN01311,1154,2025-04-20 04:00:00,Deposit,96288,Debit Card,North Branch,Hyderabad,Success,April
+TXN01312,1156,2025-04-20 06:00:00,Withdrawal,95980,Debit Card,Main Branch,Delhi,Success,April
+TXN01313,1114,2025-04-20 08:00:00,Transfer,90670,Debit Card,North Branch,Bangalore,Success,April
+TXN01314,1049,2025-04-20 10:00:00,Withdrawal,91424,Cash,Main Branch,Pune,Success,April
+TXN01315,1199,2025-04-20 12:00:00,Withdrawal,78387,UPI,Main Branch,Pune,Failed,April
+TXN01317,1084,2025-04-20 16:00:00,Withdrawal,99429,Credit Card,Main Branch,Delhi,Success,April
+TXN01318,1105,2025-04-20 18:00:00,Transfer,98475,Cash,Main Branch,Bangalore,Success,April
+TXN01320,1148,2025-04-20 22:00:00,Transfer,75021,Credit Card,Main Branch,Delhi,Success,April
+TXN01321,1118,2025-04-21 00:00:00,Transfer,83868,Cash,South Branch,Bangalore,Success,April
+TXN01327,1071,2025-04-21 12:00:00,Deposit,82924,Net Banking,South Branch,Hyderabad,Failed,April
+TXN01332,1184,2025-04-21 22:00:00,Withdrawal,90041,UPI,Main Branch,Pune,Success,April
+TXN01337,1049,2025-04-22 08:00:00,Withdrawal,79490,Debit Card,City Branch,Mumbai,Success,April
+TXN01345,1078,2025-04-23 00:00:00,Deposit,97251,Cash,South Branch,Pune,Success,April
+TXN01350,1114,2025-04-23 10:00:00,Withdrawal,93777,Credit Card,North Branch,Mumbai,Success,April
+TXN01351,1166,2025-04-23 12:00:00,Transfer,77970,Net Banking,Main Branch,Bangalore,Pending,April
+TXN01352,1179,2025-04-23 14:00:00,Transfer,81471,Cash,Main Branch,Bangalore,Success,April
+TXN01354,1132,2025-04-23 18:00:00,Withdrawal,90675,Debit Card,Main Branch,Pune,Success,April
+TXN01355,1129,2025-04-23 20:00:00,Withdrawal,98166,Cash,City Branch,Bangalore,Success,April
+TXN01359,1103,2025-04-24 04:00:00,Withdrawal,84201,Credit Card,North Branch,Pune,Success,April
+TXN01362,1010,2025-04-24 10:00:00,Deposit,79509,Credit Card,North Branch,Mumbai,Success,April
+TXN01366,1087,2025-04-24 18:00:00,Deposit,86138,Cash,City Branch,Mumbai,Success,April
+TXN01375,1067,2025-04-25 12:00:00,Deposit,91325,UPI,Main Branch,Mumbai,Pending,April
+TXN01378,1054,2025-04-25 18:00:00,Deposit,82576,Credit Card,South Branch,Pune,Success,April
+TXN01379,1067,2025-04-25 20:00:00,Transfer,92516,UPI,Main Branch,Pune,Failed,April
+TXN01387,1088,2025-04-26 12:00:00,Withdrawal,91860,Cash,North Branch,Pune,Success,April
+TXN01400,1074,2025-04-27 14:00:00,Withdrawal,78514,Net Banking,North Branch,Mumbai,Success,April
+TXN01406,1112,2025-04-28 02:00:00,Deposit,83066,Net Banking,Main Branch,Pune,Success,April
+TXN01408,1147,2025-04-28 06:00:00,Transfer,84358,Debit Card,City Branch,Bangalore,Success,April
+TXN01409,1036,2025-04-28 08:00:00,Withdrawal,84253,Net Banking,North Branch,Bangalore,Success,April
+TXN01412,1082,2025-04-28 14:00:00,Withdrawal,77542,UPI,North Branch,Hyderabad,Success,April
+TXN01417,1148,2025-04-29 00:00:00,Withdrawal,79047,Credit Card,Main Branch,Bangalore,Failed,April
+TXN01422,1140,2025-04-29 10:00:00,Deposit,96596,Credit Card,Main Branch,Pune,Success,April
+TXN01428,1053,2025-04-29 22:00:00,Deposit,91064,Debit Card,City Branch,Mumbai,Success,April
+TXN01439,1114,2025-04-30 20:00:00,Deposit,89414,Credit Card,City Branch,Mumbai,Success,April
+TXN01442,1009,2025-05-01 02:00:00,Withdrawal,77166,Credit Card,North Branch,Bangalore,Success,May
+TXN01447,1022,2025-05-01 12:00:00,Transfer,91991,Net Banking,Main Branch,Hyderabad,Success,May
+TXN01448,1004,2025-05-01 14:00:00,Deposit,76960,Net Banking,Main Branch,Delhi,Failed,May
+TXN01449,1154,2025-05-01 16:00:00,Deposit,93785,UPI,North Branch,Mumbai,Success,May
+TXN01451,1029,2025-05-01 20:00:00,Withdrawal,85777,Net Banking,City Branch,Mumbai,Success,May
+TXN01454,1037,2025-05-02 02:00:00,Transfer,80015,Credit Card,South Branch,Pune,Success,May
+TXN01456,1070,2025-05-02 06:00:00,Withdrawal,86448,UPI,City Branch,Delhi,Success,May
+TXN01459,1085,2025-05-02 12:00:00,Transfer,75247,Debit Card,City Branch,Hyderabad,Success,May
+TXN01462,1041,2025-05-02 18:00:00,Deposit,99850,Net Banking,South Branch,Hyderabad,Success,May
+TXN01469,1076,2025-05-03 08:00:00,Deposit,81107,Debit Card,Main Branch,Delhi,Success,May
+TXN01476,1031,2025-05-03 22:00:00,Transfer,99814,Credit Card,North Branch,Mumbai,Success,May
+TXN01485,1145,2025-05-04 16:00:00,Deposit,95952,Net Banking,South Branch,Delhi,Success,May
+TXN01486,1154,2025-05-04 18:00:00,Transfer,91203,Debit Card,South Branch,Pune,Success,May
+TXN01487,1190,2025-05-04 20:00:00,Deposit,92144,Net Banking,South Branch,Delhi,Pending,May
+TXN01490,1064,2025-05-05 02:00:00,Deposit,95912,Net Banking,North Branch,Delhi,Success,May
+TXN01499,1026,2025-05-05 20:00:00,Transfer,96848,Cash,Main Branch,Hyderabad,Success,May
+TXN01502,1011,2025-05-06 02:00:00,Deposit,83651,UPI,City Branch,Bangalore,Success,May
+TXN01505,1164,2025-05-06 08:00:00,Withdrawal,81092,UPI,City Branch,Pune,Success,May
+TXN01508,1039,2025-05-06 14:00:00,Deposit,88127,Credit Card,North Branch,Hyderabad,Success,May
+TXN01510,1098,2025-05-06 18:00:00,Transfer,92715,Credit Card,Main Branch,Delhi,Success,May
+TXN01515,1069,2025-05-07 04:00:00,Withdrawal,85032,Credit Card,South Branch,Mumbai,Failed,May
+TXN01516,1056,2025-05-07 06:00:00,Transfer,95528,Credit Card,City Branch,Hyderabad,Success,May
+TXN01518,1036,2025-05-07 10:00:00,Deposit,86749,Credit Card,Main Branch,Hyderabad,Success,May
+TXN01520,1081,2025-05-07 14:00:00,Transfer,84839,Credit Card,City Branch,Bangalore,Success,May
+TXN01525,1073,2025-05-08 00:00:00,Transfer,88363,Debit Card,Main Branch,Pune,Failed,May
+TXN01532,1042,2025-05-08 14:00:00,Withdrawal,83261,Cash,North Branch,Pune,Success,May
+TXN01534,1039,2025-05-08 18:00:00,Transfer,85153,Cash,South Branch,Delhi,Success,May
+TXN01539,1179,2025-05-09 04:00:00,Deposit,81741,Net Banking,Main Branch,Bangalore,Pending,May
+TXN01546,1187,2025-05-09 18:00:00,Transfer,76721,UPI,Main Branch,Bangalore,Success,May
+TXN01550,1074,2025-05-10 02:00:00,Deposit,76356,UPI,Main Branch,Mumbai,Success,May
+TXN01552,1055,2025-05-10 06:00:00,Withdrawal,77356,Cash,North Branch,Mumbai,Success,May
+TXN01555,1062,2025-05-10 12:00:00,Transfer,82730,Net Banking,South Branch,Bangalore,Success,May
+TXN01562,1198,2025-05-11 02:00:00,Deposit,82435,Credit Card,South Branch,Bangalore,Success,May
+TXN01563,1200,2025-05-11 04:00:00,Deposit,75299,Debit Card,South Branch,Delhi,Success,May
+TXN01567,1143,2025-05-11 12:00:00,Withdrawal,91307,Debit Card,City Branch,Pune,Success,May
+TXN01568,1059,2025-05-11 14:00:00,Transfer,91021,UPI,South Branch,Hyderabad,Success,May
+TXN01569,1154,2025-05-11 16:00:00,Deposit,76872,UPI,South Branch,Mumbai,Success,May
+TXN01572,1047,2025-05-11 22:00:00,Withdrawal,83012,UPI,South Branch,Delhi,Success,May
+TXN01574,1010,2025-05-12 02:00:00,Withdrawal,85581,Debit Card,North Branch,Pune,Success,May
+TXN01575,1016,2025-05-12 04:00:00,Deposit,88653,Cash,North Branch,Mumbai,Success,May
+TXN01578,1151,2025-05-12 10:00:00,Transfer,91103,Cash,Main Branch,Pune,Success,May
+TXN01579,1026,2025-05-12 12:00:00,Withdrawal,96841,Debit Card,South Branch,Mumbai,Success,May
+TXN01582,1014,2025-05-12 18:00:00,Deposit,78310,Net Banking,Main Branch,Delhi,Failed,May
+TXN01584,1117,2025-05-12 22:00:00,Deposit,87989,Cash,North Branch,Mumbai,Failed,May
+TXN01585,1007,2025-05-13 00:00:00,Withdrawal,95485,Debit Card,South Branch,Mumbai,Success,May
+TXN01596,1103,2025-05-13 22:00:00,Withdrawal,84921,Debit Card,Main Branch,Bangalore,Success,May
+TXN01597,1017,2025-05-14 00:00:00,Deposit,83683,Credit Card,Main Branch,Delhi,Success,May
+TXN01602,1188,2025-05-14 10:00:00,Transfer,95368,Credit Card,Main Branch,Mumbai,Success,May
+TXN01611,1039,2025-05-15 04:00:00,Transfer,75420,Cash,City Branch,Mumbai,Success,May
+TXN01618,1161,2025-05-15 18:00:00,Deposit,98948,Net Banking,City Branch,Pune,Success,May
+TXN01621,1108,2025-05-16 00:00:00,Withdrawal,76195,Debit Card,City Branch,Hyderabad,Success,May
+TXN01622,1126,2025-05-16 02:00:00,Deposit,85793,Credit Card,Main Branch,Hyderabad,Pending,May
+TXN01629,1141,2025-05-16 16:00:00,Deposit,93719,Credit Card,South Branch,Pune,Success,May
+TXN01630,1018,2025-05-16 18:00:00,Deposit,82116,Credit Card,City Branch,Mumbai,Success,May
+TXN01638,1062,2025-05-17 10:00:00,Withdrawal,86108,Cash,Main Branch,Hyderabad,Success,May
+TXN01644,1158,2025-05-17 22:00:00,Transfer,79460,Debit Card,South Branch,Bangalore,Success,May
+TXN01647,1084,2025-05-18 04:00:00,Transfer,76392,Debit Card,City Branch,Bangalore,Success,May
+TXN01652,1173,2025-05-18 14:00:00,Deposit,80310,Net Banking,Main Branch,Delhi,Success,May
+TXN01656,1068,2025-05-18 22:00:00,Transfer,92253,Net Banking,North Branch,Pune,Success,May
+TXN01658,1190,2025-05-19 02:00:00,Deposit,76381,Cash,North Branch,Mumbai,Success,May
+TXN01661,1176,2025-05-19 08:00:00,Withdrawal,86795,Cash,South Branch,Bangalore,Failed,May
+TXN01667,1121,2025-05-19 20:00:00,Withdrawal,91381,Cash,South Branch,Pune,Success,May
+TXN01671,1187,2025-05-20 04:00:00,Withdrawal,94802,UPI,City Branch,Hyderabad,Success,May
+TXN01672,1037,2025-05-20 06:00:00,Withdrawal,93708,Net Banking,City Branch,Delhi,Success,May
+TXN01685,1153,2025-05-21 08:00:00,Withdrawal,96190,Debit Card,South Branch,Mumbai,Success,May
+TXN01694,1054,2025-05-22 02:00:00,Deposit,85305,UPI,Main Branch,Mumbai,Success,May
+TXN01702,1120,2025-05-22 18:00:00,Transfer,79559,Credit Card,North Branch,Hyderabad,Pending,May
+TXN01705,1005,2025-05-23 00:00:00,Deposit,84293,Cash,City Branch,Mumbai,Success,May
+TXN01709,1009,2025-05-23 08:00:00,Transfer,91210,Net Banking,South Branch,Bangalore,Success,May
+TXN01710,1099,2025-05-23 10:00:00,Withdrawal,97985,Credit Card,City Branch,Delhi,Success,May
+TXN01712,1122,2025-05-23 14:00:00,Transfer,83609,UPI,City Branch,Pune,Success,May
+TXN01713,1061,2025-05-23 16:00:00,Withdrawal,91373,Cash,North Branch,Mumbai,Success,May
+TXN01716,1178,2025-05-23 22:00:00,Withdrawal,77683,UPI,City Branch,Mumbai,Success,May
+TXN01724,1125,2025-05-24 14:00:00,Withdrawal,85703,Cash,City Branch,Delhi,Success,May
+TXN01731,1011,2025-05-25 04:00:00,Withdrawal,97112,Credit Card,North Branch,Hyderabad,Success,May
+TXN01735,1123,2025-05-25 12:00:00,Withdrawal,83691,Debit Card,Main Branch,Mumbai,Success,May
+TXN01745,1005,2025-05-26 08:00:00,Transfer,98657,Debit Card,City Branch,Delhi,Success,May
+TXN01750,1072,2025-05-26 18:00:00,Transfer,97460,Cash,City Branch,Delhi,Failed,May
+TXN01752,1176,2025-05-26 22:00:00,Deposit,77161,Debit Card,Main Branch,Delhi,Success,May
+TXN01753,1090,2025-05-27 00:00:00,Withdrawal,94396,Cash,Main Branch,Bangalore,Failed,May
+TXN01756,1037,2025-05-27 06:00:00,Deposit,93093,Cash,South Branch,Hyderabad,Failed,May
+TXN01758,1176,2025-05-27 10:00:00,Deposit,79154,Cash,North Branch,Pune,Failed,May
+TXN01760,1197,2025-05-27 14:00:00,Deposit,85379,Net Banking,South Branch,Pune,Success,May
+TXN01765,1062,2025-05-28 00:00:00,Withdrawal,91099,Credit Card,Main Branch,Delhi,Success,May
+TXN01769,1067,2025-05-28 08:00:00,Transfer,99688,Debit Card,Main Branch,Delhi,Success,May
+TXN01771,1040,2025-05-28 12:00:00,Transfer,99172,UPI,City Branch,Pune,Success,May
+TXN01773,1040,2025-05-28 16:00:00,Withdrawal,85222,Debit Card,City Branch,Pune,Success,May
+TXN01774,1091,2025-05-28 18:00:00,Deposit,94886,Debit Card,Main Branch,Pune,Success,May
+TXN01780,1092,2025-05-29 06:00:00,Deposit,98762,Cash,South Branch,Delhi,Success,May
+TXN01790,1181,2025-05-30 02:00:00,Deposit,86258,Cash,Main Branch,Pune,Success,May
+TXN01792,1100,2025-05-30 06:00:00,Deposit,94220,Debit Card,South Branch,Pune,Failed,May
+TXN01796,1188,2025-05-30 14:00:00,Deposit,86205,UPI,Main Branch,Hyderabad,Failed,May
+TXN01801,1031,2025-05-31 00:00:00,Transfer,99504,Cash,City Branch,Bangalore,Success,May
+TXN01810,1159,2025-05-31 18:00:00,Transfer,88151,Cash,Main Branch,Hyderabad,Success,May
+TXN01817,1194,2025-06-01 08:00:00,Withdrawal,96049,Cash,North Branch,Mumbai,Success,June
+TXN01820,1155,2025-06-01 14:00:00,Deposit,85905,Credit Card,City Branch,Pune,Pending,June
+TXN01823,1104,2025-06-01 20:00:00,Transfer,82643,Net Banking,Main Branch,Pune,Success,June
+TXN01824,1098,2025-06-01 22:00:00,Withdrawal,92098,Net Banking,Main Branch,Delhi,Success,June
+TXN01825,1188,2025-06-02 00:00:00,Transfer,77178,Credit Card,Main Branch,Hyderabad,Success,June
+TXN01826,1192,2025-06-02 02:00:00,Deposit,83070,Cash,South Branch,Hyderabad,Success,June
+TXN01829,1163,2025-06-02 08:00:00,Withdrawal,88101,Debit Card,City Branch,Delhi,Success,June
+TXN01830,1070,2025-06-02 10:00:00,Withdrawal,87504,Net Banking,South Branch,Bangalore,Success,June
+TXN01832,1199,2025-06-02 14:00:00,Transfer,85936,Cash,North Branch,Hyderabad,Success,June
+TXN01842,1096,2025-06-03 10:00:00,Deposit,92709,Debit Card,South Branch,Mumbai,Success,June
+TXN01850,1118,2025-06-04 02:00:00,Withdrawal,90987,Cash,North Branch,Delhi,Success,June
+TXN01851,1193,2025-06-04 04:00:00,Deposit,81081,Debit Card,North Branch,Hyderabad,Success,June
+TXN01854,1050,2025-06-04 10:00:00,Deposit,87997,Debit Card,South Branch,Hyderabad,Success,June
+TXN01856,1192,2025-06-04 14:00:00,Withdrawal,84403,UPI,Main Branch,Delhi,Success,June
+TXN01860,1180,2025-06-04 22:00:00,Withdrawal,80374,UPI,Main Branch,Delhi,Failed,June
+TXN01861,1125,2025-06-05 00:00:00,Transfer,86655,Debit Card,North Branch,Delhi,Success,June
+TXN01865,1033,2025-06-05 08:00:00,Transfer,93768,Debit Card,Main Branch,Pune,Success,June
+TXN01867,1111,2025-06-05 12:00:00,Deposit,95293,Net Banking,City Branch,Bangalore,Success,June
+TXN01869,1160,2025-06-05 16:00:00,Transfer,98011,Debit Card,South Branch,Delhi,Success,June
+TXN01870,1179,2025-06-05 18:00:00,Deposit,90390,UPI,City Branch,Bangalore,Success,June
+TXN01874,1029,2025-06-06 02:00:00,Transfer,99877,Debit Card,North Branch,Pune,Success,June
+TXN01879,1015,2025-06-06 12:00:00,Withdrawal,78884,UPI,Main Branch,Mumbai,Success,June
+TXN01880,1119,2025-06-06 14:00:00,Withdrawal,98823,Net Banking,City Branch,Bangalore,Success,June
+TXN01881,1029,2025-06-06 16:00:00,Deposit,81244,Cash,City Branch,Delhi,Success,June
+TXN01888,1084,2025-06-07 06:00:00,Transfer,81801,Cash,North Branch,Mumbai,Success,June
+TXN01890,1027,2025-06-07 10:00:00,Transfer,99744,UPI,South Branch,Bangalore,Success,June
+TXN01893,1126,2025-06-07 16:00:00,Transfer,76220,Credit Card,City Branch,Pune,Success,June
+TXN01901,1006,2025-06-08 08:00:00,Withdrawal,99696,Cash,South Branch,Hyderabad,Success,June
+TXN01902,1147,2025-06-08 10:00:00,Transfer,95118,UPI,Main Branch,Pune,Success,June
+TXN01904,1197,2025-06-08 14:00:00,Transfer,97376,Net Banking,North Branch,Pune,Success,June
+TXN01912,1189,2025-06-09 06:00:00,Transfer,92016,Debit Card,City Branch,Bangalore,Success,June
+TXN01926,1053,2025-06-10 10:00:00,Transfer,89770,Cash,South Branch,Mumbai,Success,June
+TXN01927,1008,2025-06-10 12:00:00,Transfer,88838,UPI,North Branch,Pune,Success,June
+TXN01933,1131,2025-06-11 00:00:00,Transfer,97898,Net Banking,South Branch,Pune,Success,June
+TXN01934,1093,2025-06-11 02:00:00,Withdrawal,83729,Net Banking,Main Branch,Hyderabad,Success,June
+TXN01938,1024,2025-06-11 10:00:00,Deposit,99824,Debit Card,South Branch,Bangalore,Success,June
+TXN01943,1046,2025-06-11 20:00:00,Deposit,90655,UPI,Main Branch,Mumbai,Success,June
+TXN01944,1015,2025-06-11 22:00:00,Withdrawal,85124,UPI,Main Branch,Delhi,Failed,June
+TXN01947,1017,2025-06-12 04:00:00,Transfer,94142,Debit Card,Main Branch,Pune,Success,June
+TXN01948,1126,2025-06-12 06:00:00,Withdrawal,83351,Debit Card,North Branch,Mumbai,Success,June
+TXN01952,1176,2025-06-12 14:00:00,Withdrawal,79401,Debit Card,South Branch,Mumbai,Success,June
+TXN01961,1072,2025-06-13 08:00:00,Deposit,93708,Debit Card,South Branch,Mumbai,Success,June
+TXN01964,1064,2025-06-13 14:00:00,Transfer,99602,Debit Card,City Branch,Hyderabad,Success,June
+TXN01967,1095,2025-06-13 20:00:00,Deposit,87810,Debit Card,North Branch,Hyderabad,Success,June
+TXN01974,1169,2025-06-14 10:00:00,Deposit,95050,Net Banking,South Branch,Pune,Success,June
+TXN01977,1179,2025-06-14 16:00:00,Deposit,75253,Debit Card,South Branch,Pune,Success,June
+TXN01978,1088,2025-06-14 18:00:00,Deposit,86340,Credit Card,City Branch,Delhi,Success,June
+TXN01979,1041,2025-06-14 20:00:00,Withdrawal,94338,Cash,North Branch,Mumbai,Success,June
+TXN01986,1054,2025-06-15 10:00:00,Transfer,95522,Credit Card,South Branch,Delhi,Success,June
+TXN01987,1086,2025-06-15 12:00:00,Deposit,88693,Net Banking,South Branch,Delhi,Success,June
+TXN01990,1161,2025-06-15 18:00:00,Transfer,75530,UPI,Main Branch,Bangalore,Success,June
+TXN01996,1158,2025-06-16 06:00:00,Withdrawal,75951,Debit Card,South Branch,Mumbai,Success,June
+TXN02001,1150,2025-06-16 16:00:00,Withdrawal,75687,Debit Card,Main Branch,Mumbai,Success,June
+TXN02007,1174,2025-06-17 04:00:00,Transfer,95010,Cash,North Branch,Hyderabad,Failed,June
+TXN02012,1172,2025-06-17 14:00:00,Transfer,76195,Debit Card,South Branch,Hyderabad,Success,June
+TXN02015,1061,2025-06-17 20:00:00,Withdrawal,83761,Credit Card,North Branch,Bangalore,Success,June
+TXN02017,1123,2025-06-18 00:00:00,Deposit,89505,Debit Card,City Branch,Delhi,Success,June
+TXN02021,1073,2025-06-18 08:00:00,Withdrawal,82736,Debit Card,South Branch,Mumbai,Success,June
+TXN02026,1008,2025-06-18 18:00:00,Deposit,98794,Credit Card,South Branch,Pune,Success,June
+TXN02030,1062,2025-06-19 02:00:00,Transfer,98636,Net Banking,Main Branch,Delhi,Failed,June
+TXN02031,1084,2025-06-19 04:00:00,Transfer,92138,Net Banking,City Branch,Delhi,Success,June
+TXN02036,1084,2025-06-19 14:00:00,Deposit,77134,UPI,South Branch,Hyderabad,Success,June
+TXN02037,1132,2025-06-19 16:00:00,Withdrawal,76552,UPI,Main Branch,Mumbai,Success,June
+TXN02043,1003,2025-06-20 04:00:00,Deposit,79820,Credit Card,North Branch,Delhi,Pending,June
+TXN02048,1014,2025-06-20 14:00:00,Transfer,82765,Credit Card,Main Branch,Delhi,Success,June
+TXN02052,1141,2025-06-20 22:00:00,Transfer,97052,Cash,North Branch,Hyderabad,Success,June
+TXN02056,1147,2025-06-21 06:00:00,Transfer,94509,UPI,Main Branch,Bangalore,Success,June
+TXN02060,1136,2025-06-21 14:00:00,Withdrawal,96994,Net Banking,South Branch,Delhi,Success,June
+TXN02067,1082,2025-06-22 04:00:00,Transfer,87028,Net Banking,South Branch,Hyderabad,Success,June
+TXN02068,1198,2025-06-22 06:00:00,Withdrawal,78898,UPI,Main Branch,Delhi,Success,June
+TXN02073,1056,2025-06-22 16:00:00,Transfer,92252,Cash,South Branch,Bangalore,Failed,June
+TXN02088,1159,2025-06-23 22:00:00,Deposit,89333,UPI,South Branch,Hyderabad,Failed,June
+TXN02090,1189,2025-06-24 02:00:00,Deposit,96456,Cash,North Branch,Mumbai,Success,June
+TXN02097,1020,2025-06-24 16:00:00,Deposit,87312,Net Banking,North Branch,Delhi,Success,June
+TXN02101,1177,2025-06-25 00:00:00,Deposit,85450,Credit Card,South Branch,Delhi,Success,June
+TXN02117,1125,2025-06-26 08:00:00,Deposit,83904,Credit Card,South Branch,Mumbai,Success,June
+TXN02120,1018,2025-06-26 14:00:00,Transfer,75260,Cash,South Branch,Mumbai,Success,June
+TXN02121,1040,2025-06-26 16:00:00,Transfer,92762,UPI,North Branch,Hyderabad,Success,June
+TXN02122,1021,2025-06-26 18:00:00,Withdrawal,88767,UPI,South Branch,Hyderabad,Success,June
+TXN02126,1008,2025-06-27 02:00:00,Transfer,84206,Net Banking,South Branch,Hyderabad,Failed,June
+TXN02127,1100,2025-06-27 04:00:00,Deposit,78118,Debit Card,South Branch,Mumbai,Success,June
+TXN02128,1087,2025-06-27 06:00:00,Transfer,99954,UPI,South Branch,Bangalore,Success,June
+TXN02131,1014,2025-06-27 12:00:00,Withdrawal,86676,Credit Card,North Branch,Pune,Success,June
+TXN02132,1078,2025-06-27 14:00:00,Deposit,79043,Credit Card,City Branch,Pune,Pending,June
+TXN02134,1119,2025-06-27 18:00:00,Withdrawal,98941,Debit Card,South Branch,Mumbai,Pending,June
+TXN02135,1037,2025-06-27 20:00:00,Transfer,79802,Credit Card,City Branch,Delhi,Success,June
+TXN02137,1166,2025-06-28 00:00:00,Transfer,98638,Net Banking,City Branch,Pune,Success,June
+TXN02138,1041,2025-06-28 02:00:00,Deposit,92608,Net Banking,Main Branch,Pune,Success,June
+TXN02145,1130,2025-06-28 16:00:00,Withdrawal,98484,Net Banking,Main Branch,Bangalore,Pending,June
+TXN02162,1139,2025-06-30 02:00:00,Transfer,94434,Debit Card,City Branch,Hyderabad,Success,June
+TXN02163,1010,2025-06-30 04:00:00,Deposit,98848,Net Banking,South Branch,Bangalore,Success,June
+TXN02164,1195,2025-06-30 06:00:00,Withdrawal,77618,Net Banking,City Branch,Pune,Success,June
+TXN02167,1080,2025-06-30 12:00:00,Transfer,84218,Debit Card,North Branch,Bangalore,Success,June
+TXN02173,1001,2025-07-01 00:00:00,Withdrawal,99867,UPI,North Branch,Pune,Success,July
+TXN02177,1171,2025-07-01 08:00:00,Withdrawal,82513,Cash,South Branch,Pune,Success,July
+TXN02178,1001,2025-07-01 10:00:00,Deposit,83446,Credit Card,South Branch,Pune,Success,July
+TXN02198,1114,2025-07-03 02:00:00,Transfer,96064,Cash,City Branch,Bangalore,Pending,July
+TXN02210,1069,2025-07-04 02:00:00,Deposit,83709,Debit Card,City Branch,Delhi,Success,July
+TXN02221,1039,2025-07-05 00:00:00,Transfer,97880,Debit Card,South Branch,Mumbai,Failed,July
+TXN02227,1038,2025-07-05 12:00:00,Deposit,96482,Cash,Main Branch,Hyderabad,Success,July
+TXN02233,1052,2025-07-06 00:00:00,Withdrawal,94627,Credit Card,South Branch,Delhi,Success,July
+TXN02234,1080,2025-07-06 02:00:00,Withdrawal,83437,Debit Card,Main Branch,Hyderabad,Success,July
+TXN02242,1157,2025-07-06 18:00:00,Withdrawal,83138,Credit Card,South Branch,Bangalore,Success,July
+TXN02243,1096,2025-07-06 20:00:00,Transfer,90764,Cash,South Branch,Delhi,Success,July
+TXN02248,1034,2025-07-07 06:00:00,Deposit,93797,Credit Card,Main Branch,Pune,Success,July
+TXN02255,1145,2025-07-07 20:00:00,Deposit,89436,UPI,Main Branch,Mumbai,Success,July
+TXN02257,1136,2025-07-08 00:00:00,Withdrawal,80183,Debit Card,North Branch,Delhi,Success,July
+TXN02258,1047,2025-07-08 02:00:00,Transfer,97025,UPI,City Branch,Bangalore,Pending,July
+TXN02260,1076,2025-07-08 06:00:00,Deposit,88384,Net Banking,South Branch,Hyderabad,Success,July
+TXN02261,1072,2025-07-08 08:00:00,Deposit,91484,Debit Card,City Branch,Delhi,Success,July
+TXN02269,1142,2025-07-09 00:00:00,Deposit,94812,Debit Card,South Branch,Hyderabad,Success,July
+TXN02271,1048,2025-07-09 04:00:00,Withdrawal,86887,UPI,Main Branch,Hyderabad,Success,July
+TXN02272,1069,2025-07-09 06:00:00,Withdrawal,83284,Cash,Main Branch,Hyderabad,Success,July
+TXN02274,1090,2025-07-09 10:00:00,Withdrawal,76615,Net Banking,City Branch,Pune,Success,July
+TXN02278,1198,2025-07-09 18:00:00,Withdrawal,94435,Debit Card,Main Branch,Hyderabad,Success,July
+TXN02282,1169,2025-07-10 02:00:00,Deposit,88706,Debit Card,South Branch,Delhi,Success,July
+TXN02284,1176,2025-07-10 06:00:00,Deposit,76920,Net Banking,North Branch,Mumbai,Success,July
+TXN02285,1013,2025-07-10 08:00:00,Withdrawal,87373,UPI,North Branch,Hyderabad,Success,July
+TXN02290,1098,2025-07-10 18:00:00,Deposit,92407,Debit Card,City Branch,Hyderabad,Success,July
+TXN02298,1141,2025-07-11 10:00:00,Withdrawal,93111,Cash,Main Branch,Pune,Success,July
+TXN02301,1109,2025-07-11 16:00:00,Deposit,95787,Credit Card,North Branch,Delhi,Success,July
+TXN02304,1088,2025-07-11 22:00:00,Deposit,98403,Net Banking,City Branch,Pune,Success,July
+TXN02309,1065,2025-07-12 08:00:00,Deposit,90744,Debit Card,North Branch,Delhi,Pending,July
+TXN02312,1143,2025-07-12 14:00:00,Deposit,82101,Net Banking,North Branch,Bangalore,Failed,July
+TXN02317,1161,2025-07-13 00:00:00,Withdrawal,98415,UPI,Main Branch,Hyderabad,Success,July
+TXN02318,1049,2025-07-13 02:00:00,Withdrawal,95594,Credit Card,South Branch,Bangalore,Success,July
+TXN02319,1035,2025-07-13 04:00:00,Withdrawal,82781,Credit Card,North Branch,Pune,Success,July
+TXN02327,1194,2025-07-13 20:00:00,Transfer,87844,UPI,North Branch,Bangalore,Success,July
+TXN02328,1174,2025-07-13 22:00:00,Deposit,79403,Debit Card,Main Branch,Hyderabad,Failed,July
+TXN02329,1009,2025-07-14 00:00:00,Transfer,85679,Debit Card,City Branch,Delhi,Success,July
+TXN02332,1026,2025-07-14 06:00:00,Deposit,99164,Credit Card,Main Branch,Pune,Success,July
+TXN02337,1156,2025-07-14 16:00:00,Deposit,75682,Debit Card,South Branch,Pune,Success,July
+TXN02338,1117,2025-07-14 18:00:00,Withdrawal,81314,Debit Card,City Branch,Bangalore,Success,July
+TXN02340,1153,2025-07-14 22:00:00,Transfer,92260,Net Banking,City Branch,Hyderabad,Success,July
+TXN02343,1048,2025-07-15 04:00:00,Withdrawal,75047,Credit Card,South Branch,Delhi,Failed,July
+TXN02349,1087,2025-07-15 16:00:00,Withdrawal,96871,Net Banking,South Branch,Bangalore,Success,July
+TXN02351,1046,2025-07-15 20:00:00,Deposit,84830,UPI,North Branch,Delhi,Pending,July
+TXN02354,1171,2025-07-16 02:00:00,Transfer,86693,Net Banking,South Branch,Delhi,Success,July
+TXN02356,1151,2025-07-16 06:00:00,Deposit,75626,Net Banking,North Branch,Pune,Success,July
+TXN02362,1143,2025-07-16 18:00:00,Withdrawal,92037,Credit Card,Main Branch,Delhi,Success,July
+TXN02364,1036,2025-07-16 22:00:00,Withdrawal,91813,Net Banking,North Branch,Hyderabad,Success,July
+TXN02366,1015,2025-07-17 02:00:00,Withdrawal,83130,UPI,South Branch,Delhi,Success,July
+TXN02367,1068,2025-07-17 04:00:00,Withdrawal,86073,Debit Card,North Branch,Bangalore,Success,July
+TXN02371,1034,2025-07-17 12:00:00,Withdrawal,86962,Net Banking,South Branch,Hyderabad,Success,July
+TXN02380,1035,2025-07-18 06:00:00,Transfer,87084,Debit Card,Main Branch,Hyderabad,Success,July
+TXN02382,1144,2025-07-18 10:00:00,Deposit,93843,UPI,City Branch,Pune,Pending,July
+TXN02391,1090,2025-07-19 04:00:00,Withdrawal,94515,Net Banking,City Branch,Hyderabad,Success,July
+TXN02396,1108,2025-07-19 14:00:00,Deposit,76864,Net Banking,City Branch,Delhi,Success,July
+TXN02397,1074,2025-07-19 16:00:00,Deposit,99174,Credit Card,City Branch,Hyderabad,Success,July
+TXN02402,1191,2025-07-20 02:00:00,Transfer,86369,Cash,Main Branch,Bangalore,Success,July
+TXN02408,1036,2025-07-20 14:00:00,Deposit,98735,UPI,North Branch,Pune,Success,July
+TXN02410,1196,2025-07-20 18:00:00,Transfer,93867,Debit Card,City Branch,Delhi,Pending,July
+TXN02411,1118,2025-07-20 20:00:00,Withdrawal,88910,Net Banking,North Branch,Bangalore,Failed,July
+TXN02413,1054,2025-07-21 00:00:00,Transfer,88045,Cash,North Branch,Mumbai,Failed,July
+TXN02417,1173,2025-07-21 08:00:00,Deposit,84885,Credit Card,South Branch,Pune,Success,July
+TXN02422,1119,2025-07-21 18:00:00,Withdrawal,78350,Cash,North Branch,Hyderabad,Failed,July
+TXN02426,1137,2025-07-22 02:00:00,Transfer,97191,Net Banking,North Branch,Hyderabad,Success,July
+TXN02430,1010,2025-07-22 10:00:00,Withdrawal,77811,Credit Card,North Branch,Mumbai,Pending,July
+TXN02432,1121,2025-07-22 14:00:00,Transfer,78332,UPI,North Branch,Mumbai,Success,July
+TXN02435,1072,2025-07-22 20:00:00,Withdrawal,93690,Debit Card,North Branch,Hyderabad,Success,July
+TXN02436,1152,2025-07-22 22:00:00,Transfer,86712,UPI,City Branch,Bangalore,Success,July
+TXN02437,1049,2025-07-23 00:00:00,Withdrawal,80622,Net Banking,Main Branch,Bangalore,Success,July
+TXN02444,1019,2025-07-23 14:00:00,Deposit,92989,UPI,South Branch,Mumbai,Success,July
+TXN02445,1100,2025-07-23 16:00:00,Transfer,89052,UPI,North Branch,Mumbai,Success,July
+TXN02449,1146,2025-07-24 00:00:00,Deposit,90604,Net Banking,City Branch,Hyderabad,Success,July
+TXN02450,1147,2025-07-24 02:00:00,Transfer,88367,Cash,North Branch,Bangalore,Success,July
+TXN02451,1164,2025-07-24 04:00:00,Deposit,88421,Credit Card,South Branch,Mumbai,Success,July
+TXN02452,1183,2025-07-24 06:00:00,Withdrawal,79464,Cash,South Branch,Delhi,Success,July
+TXN02468,1138,2025-07-25 14:00:00,Withdrawal,84374,Debit Card,Main Branch,Bangalore,Success,July
+TXN02476,1007,2025-07-26 06:00:00,Deposit,79387,UPI,Main Branch,Hyderabad,Success,July
+TXN02481,1118,2025-07-26 16:00:00,Deposit,88085,Cash,Main Branch,Mumbai,Success,July
+TXN02484,1169,2025-07-26 22:00:00,Deposit,99038,Net Banking,South Branch,Mumbai,Success,July
+TXN02496,1097,2025-07-27 22:00:00,Transfer,77942,Net Banking,City Branch,Hyderabad,Success,July
+TXN02500,1136,2025-07-28 06:00:00,Deposit,97236,Debit Card,Main Branch,Hyderabad,Success,July
+TXN02504,1169,2025-07-28 14:00:00,Transfer,97050,UPI,Main Branch,Hyderabad,Success,July
+TXN02506,1013,2025-07-28 18:00:00,Deposit,95734,Cash,South Branch,Hyderabad,Success,July
+TXN02510,1188,2025-07-29 02:00:00,Withdrawal,77439,Credit Card,City Branch,Mumbai,Success,July
+TXN02515,1149,2025-07-29 12:00:00,Withdrawal,82842,Credit Card,South Branch,Hyderabad,Success,July
+TXN02516,1008,2025-07-29 14:00:00,Deposit,77530,Net Banking,South Branch,Pune,Success,July
+TXN02528,1002,2025-07-30 14:00:00,Transfer,84316,Cash,City Branch,Delhi,Success,July
+TXN02530,1035,2025-07-30 18:00:00,Withdrawal,87222,Cash,Main Branch,Delhi,Success,July
+TXN02533,1116,2025-07-31 00:00:00,Transfer,75245,Debit Card,North Branch,Hyderabad,Success,July
+TXN02534,1008,2025-07-31 02:00:00,Transfer,95131,Debit Card,North Branch,Hyderabad,Success,July
+TXN02535,1150,2025-07-31 04:00:00,Deposit,83311,Debit Card,South Branch,Delhi,Success,July
+TXN02540,1077,2025-07-31 14:00:00,Transfer,80093,Debit Card,North Branch,Bangalore,Success,July
+TXN02545,1190,2025-08-01 00:00:00,Withdrawal,89001,UPI,North Branch,Mumbai,Failed,August
+TXN02551,1145,2025-08-01 12:00:00,Transfer,91965,Debit Card,Main Branch,Delhi,Success,August
+TXN02552,1144,2025-08-01 14:00:00,Transfer,84820,Net Banking,City Branch,Hyderabad,Success,August
+TXN02558,1023,2025-08-02 02:00:00,Withdrawal,89403,Cash,North Branch,Delhi,Success,August
+TXN02562,1118,2025-08-02 10:00:00,Transfer,87940,Cash,North Branch,Hyderabad,Success,August
+TXN02563,1005,2025-08-02 12:00:00,Withdrawal,83208,UPI,City Branch,Bangalore,Success,August
+TXN02566,1065,2025-08-02 18:00:00,Transfer,91601,Cash,Main Branch,Delhi,Success,August
+TXN02567,1121,2025-08-02 20:00:00,Withdrawal,84020,Debit Card,North Branch,Delhi,Success,August
+TXN02568,1030,2025-08-02 22:00:00,Transfer,83491,Cash,South Branch,Pune,Success,August
+TXN02576,1016,2025-08-03 14:00:00,Deposit,94720,UPI,Main Branch,Mumbai,Success,August
+TXN02580,1151,2025-08-03 22:00:00,Deposit,82743,UPI,Main Branch,Hyderabad,Success,August
+TXN02588,1067,2025-08-04 14:00:00,Deposit,79264,Net Banking,City Branch,Mumbai,Success,August
+TXN02603,1012,2025-08-05 20:00:00,Deposit,79127,UPI,North Branch,Pune,Failed,August
+TXN02604,1049,2025-08-05 22:00:00,Withdrawal,90930,UPI,Main Branch,Mumbai,Success,August
+TXN02612,1134,2025-08-06 14:00:00,Deposit,77208,Credit Card,North Branch,Pune,Success,August
+TXN02614,1080,2025-08-06 18:00:00,Withdrawal,95329,Debit Card,City Branch,Hyderabad,Failed,August
+TXN02617,1014,2025-08-07 00:00:00,Withdrawal,83129,Debit Card,South Branch,Bangalore,Failed,August
+TXN02630,1025,2025-08-08 02:00:00,Deposit,87014,Cash,South Branch,Pune,Success,August
+TXN02632,1033,2025-08-08 06:00:00,Transfer,88456,Credit Card,South Branch,Delhi,Success,August
+TXN02633,1164,2025-08-08 08:00:00,Withdrawal,90696,Net Banking,South Branch,Mumbai,Success,August
+TXN02639,1054,2025-08-08 20:00:00,Deposit,89695,Credit Card,City Branch,Mumbai,Success,August
+TXN02640,1125,2025-08-08 22:00:00,Withdrawal,83829,Cash,City Branch,Pune,Success,August
+TXN02643,1169,2025-08-09 04:00:00,Withdrawal,93437,Cash,City Branch,Delhi,Success,August
+TXN02647,1117,2025-08-09 12:00:00,Deposit,91882,Cash,Main Branch,Mumbai,Success,August
+TXN02648,1136,2025-08-09 14:00:00,Deposit,78443,Debit Card,Main Branch,Bangalore,Success,August
+TXN02649,1149,2025-08-09 16:00:00,Deposit,83171,UPI,City Branch,Pune,Success,August
+TXN02665,1146,2025-08-11 00:00:00,Deposit,95564,UPI,South Branch,Bangalore,Success,August
+TXN02669,1160,2025-08-11 08:00:00,Withdrawal,93617,Net Banking,City Branch,Pune,Success,August
+TXN02674,1151,2025-08-11 18:00:00,Transfer,89280,Cash,North Branch,Hyderabad,Success,August
+TXN02678,1010,2025-08-12 02:00:00,Withdrawal,83227,Credit Card,North Branch,Bangalore,Success,August
+TXN02679,1089,2025-08-12 04:00:00,Withdrawal,92354,Cash,City Branch,Hyderabad,Success,August
+TXN02682,1011,2025-08-12 10:00:00,Deposit,80324,Net Banking,North Branch,Mumbai,Success,August
+TXN02686,1083,2025-08-12 18:00:00,Transfer,87795,Cash,South Branch,Pune,Success,August
+TXN02692,1190,2025-08-13 06:00:00,Withdrawal,88879,Credit Card,City Branch,Bangalore,Success,August
+TXN02700,1103,2025-08-13 22:00:00,Withdrawal,77357,Cash,North Branch,Delhi,Success,August
+TXN02703,1101,2025-08-14 04:00:00,Withdrawal,90887,UPI,South Branch,Bangalore,Success,August
+TXN02706,1052,2025-08-14 10:00:00,Transfer,94048,UPI,South Branch,Pune,Success,August
+TXN02707,1052,2025-08-14 12:00:00,Transfer,83807,Net Banking,North Branch,Mumbai,Success,August
+TXN02709,1124,2025-08-14 16:00:00,Transfer,98397,Credit Card,South Branch,Bangalore,Success,August
+TXN02710,1166,2025-08-14 18:00:00,Deposit,80838,UPI,City Branch,Bangalore,Failed,August
+TXN02726,1149,2025-08-16 02:00:00,Withdrawal,88406,Credit Card,South Branch,Hyderabad,Failed,August
+TXN02729,1138,2025-08-16 08:00:00,Withdrawal,98818,Net Banking,City Branch,Hyderabad,Success,August
+TXN02730,1058,2025-08-16 10:00:00,Deposit,98006,Net Banking,North Branch,Hyderabad,Failed,August
+TXN02733,1133,2025-08-16 16:00:00,Transfer,93662,Cash,Main Branch,Pune,Success,August
+TXN02737,1082,2025-08-17 00:00:00,Transfer,79199,UPI,South Branch,Pune,Failed,August
+TXN02739,1160,2025-08-17 04:00:00,Transfer,78524,Net Banking,South Branch,Pune,Success,August
+TXN02742,1139,2025-08-17 10:00:00,Transfer,82594,UPI,South Branch,Pune,Success,August
+TXN02743,1191,2025-08-17 12:00:00,Transfer,78270,Debit Card,South Branch,Hyderabad,Success,August
+TXN02744,1149,2025-08-17 14:00:00,Transfer,84887,Credit Card,City Branch,Pune,Success,August
+TXN02746,1183,2025-08-17 18:00:00,Deposit,85564,UPI,City Branch,Delhi,Success,August
+TXN02747,1117,2025-08-17 20:00:00,Transfer,82091,Debit Card,North Branch,Delhi,Success,August
+TXN02748,1026,2025-08-17 22:00:00,Deposit,92780,Debit Card,North Branch,Pune,Failed,August
+TXN02751,1052,2025-08-18 04:00:00,Transfer,87512,Credit Card,North Branch,Hyderabad,Success,August
+TXN02752,1112,2025-08-18 06:00:00,Transfer,92598,Cash,South Branch,Pune,Success,August
+TXN02755,1157,2025-08-18 12:00:00,Deposit,91727,Debit Card,Main Branch,Delhi,Success,August
+TXN02757,1042,2025-08-18 16:00:00,Deposit,98443,UPI,Main Branch,Bangalore,Success,August
+TXN02767,1169,2025-08-19 12:00:00,Transfer,83303,Cash,North Branch,Delhi,Success,August
+TXN02773,1097,2025-08-20 00:00:00,Withdrawal,80312,Credit Card,South Branch,Delhi,Success,August
+TXN02777,1021,2025-08-20 08:00:00,Deposit,82835,UPI,North Branch,Hyderabad,Success,August
+TXN02780,1008,2025-08-20 14:00:00,Withdrawal,80702,Credit Card,City Branch,Bangalore,Success,August
+TXN02784,1079,2025-08-20 22:00:00,Transfer,82436,Credit Card,South Branch,Bangalore,Success,August
+TXN02787,1087,2025-08-21 04:00:00,Withdrawal,85737,Cash,North Branch,Pune,Success,August
+TXN02788,1088,2025-08-21 06:00:00,Withdrawal,82127,Credit Card,Main Branch,Bangalore,Failed,August
+TXN02792,1172,2025-08-21 14:00:00,Withdrawal,95128,Net Banking,South Branch,Mumbai,Success,August
+TXN02794,1087,2025-08-21 18:00:00,Transfer,97651,Credit Card,South Branch,Delhi,Failed,August
+TXN02795,1101,2025-08-21 20:00:00,Withdrawal,78606,UPI,South Branch,Mumbai,Success,August
+TXN02797,1077,2025-08-22 00:00:00,Withdrawal,94124,Cash,City Branch,Delhi,Success,August
+TXN02798,1200,2025-08-22 02:00:00,Withdrawal,81581,Debit Card,South Branch,Hyderabad,Success,August
+TXN02800,1043,2025-08-22 06:00:00,Deposit,76655,Debit Card,South Branch,Mumbai,Success,August
+TXN02807,1133,2025-08-22 20:00:00,Withdrawal,83497,Debit Card,Main Branch,Delhi,Success,August
+TXN02823,1096,2025-08-24 04:00:00,Withdrawal,93718,UPI,Main Branch,Hyderabad,Success,August
+TXN02824,1008,2025-08-24 06:00:00,Transfer,87716,Debit Card,North Branch,Mumbai,Failed,August
+TXN02826,1138,2025-08-24 10:00:00,Transfer,94615,Credit Card,City Branch,Delhi,Success,August
+TXN02831,1136,2025-08-24 20:00:00,Withdrawal,88629,Net Banking,City Branch,Hyderabad,Success,August
+TXN02832,1104,2025-08-24 22:00:00,Withdrawal,78022,Debit Card,North Branch,Delhi,Success,August
+TXN02837,1195,2025-08-25 08:00:00,Withdrawal,76795,UPI,City Branch,Hyderabad,Failed,August
+TXN02839,1036,2025-08-25 12:00:00,Withdrawal,84490,Debit Card,Main Branch,Mumbai,Success,August
+TXN02841,1068,2025-08-25 16:00:00,Transfer,76118,Cash,North Branch,Bangalore,Success,August
+TXN02844,1169,2025-08-25 22:00:00,Transfer,99472,UPI,North Branch,Pune,Pending,August
+TXN02848,1114,2025-08-26 06:00:00,Deposit,76564,Cash,Main Branch,Mumbai,Success,August
+TXN02851,1164,2025-08-26 12:00:00,Transfer,85113,Credit Card,Main Branch,Pune,Success,August
+TXN02853,1091,2025-08-26 16:00:00,Transfer,87331,Debit Card,City Branch,Bangalore,Failed,August
+TXN02866,1015,2025-08-27 18:00:00,Transfer,93395,Debit Card,South Branch,Pune,Success,August
+TXN02869,1146,2025-08-28 00:00:00,Withdrawal,97374,UPI,City Branch,Mumbai,Success,August
+TXN02872,1059,2025-08-28 06:00:00,Transfer,90515,Net Banking,Main Branch,Delhi,Success,August
+TXN02873,1078,2025-08-28 08:00:00,Transfer,77602,Debit Card,South Branch,Hyderabad,Success,August
+TXN02874,1124,2025-08-28 10:00:00,Deposit,83368,Net Banking,Main Branch,Delhi,Success,August
+TXN02879,1032,2025-08-28 20:00:00,Deposit,85648,UPI,South Branch,Bangalore,Success,August
+TXN02886,1032,2025-08-29 10:00:00,Withdrawal,88728,Credit Card,City Branch,Pune,Success,August
+TXN02888,1039,2025-08-29 14:00:00,Withdrawal,79930,Credit Card,North Branch,Mumbai,Success,August
+TXN02891,1018,2025-08-29 20:00:00,Withdrawal,87335,Cash,Main Branch,Hyderabad,Success,August
+TXN02893,1141,2025-08-30 00:00:00,Withdrawal,95122,Credit Card,City Branch,Delhi,Success,August
+TXN02900,1151,2025-08-30 14:00:00,Deposit,81247,Cash,Main Branch,Bangalore,Success,August
+TXN02905,1092,2025-08-31 00:00:00,Transfer,92390,Debit Card,North Branch,Bangalore,Failed,August
+TXN02907,1013,2025-08-31 04:00:00,Deposit,89896,Credit Card,North Branch,Mumbai,Success,August
+TXN02911,1027,2025-08-31 12:00:00,Transfer,89810,Debit Card,City Branch,Delhi,Success,August
+TXN02912,1050,2025-08-31 14:00:00,Transfer,87593,Cash,City Branch,Bangalore,Success,August
+TXN02914,1151,2025-08-31 18:00:00,Deposit,95517,Debit Card,City Branch,Mumbai,Success,August
+TXN02917,1022,2025-09-01 00:00:00,Deposit,79976,Cash,City Branch,Pune,Failed,September
+TXN02918,1171,2025-09-01 02:00:00,Withdrawal,98992,Debit Card,South Branch,Mumbai,Success,September
+TXN02925,1118,2025-09-01 16:00:00,Transfer,75883,UPI,City Branch,Bangalore,Failed,September
+TXN02933,1025,2025-09-02 08:00:00,Withdrawal,94694,UPI,South Branch,Hyderabad,Success,September
+TXN02942,1108,2025-09-03 02:00:00,Transfer,83800,Debit Card,North Branch,Delhi,Pending,September
+TXN02945,1193,2025-09-03 08:00:00,Transfer,80319,Net Banking,South Branch,Delhi,Success,September
+TXN02946,1132,2025-09-03 10:00:00,Withdrawal,78716,Cash,South Branch,Bangalore,Success,September
+TXN02947,1104,2025-09-03 12:00:00,Deposit,96589,Net Banking,Main Branch,Mumbai,Success,September
+TXN02950,1098,2025-09-03 18:00:00,Deposit,95313,Net Banking,Main Branch,Delhi,Success,September
+TXN02957,1169,2025-09-04 08:00:00,Withdrawal,94899,Net Banking,City Branch,Hyderabad,Success,September
+TXN02958,1112,2025-09-04 10:00:00,Withdrawal,98485,Credit Card,City Branch,Bangalore,Success,September
+TXN02959,1013,2025-09-04 12:00:00,Transfer,81714,Debit Card,South Branch,Hyderabad,Success,September
+TXN02960,1137,2025-09-04 14:00:00,Withdrawal,89019,UPI,City Branch,Hyderabad,Success,September
+TXN02961,1164,2025-09-04 16:00:00,Transfer,81172,Net Banking,City Branch,Hyderabad,Success,September
+TXN02963,1090,2025-09-04 20:00:00,Transfer,81562,Credit Card,Main Branch,Bangalore,Success,September
+TXN02970,1181,2025-09-05 10:00:00,Withdrawal,94726,UPI,City Branch,Pune,Success,September
+TXN02971,1121,2025-09-05 12:00:00,Deposit,86203,Cash,Main Branch,Hyderabad,Success,September
+TXN02973,1075,2025-09-05 16:00:00,Transfer,81003,Net Banking,Main Branch,Bangalore,Success,September
+TXN02990,1149,2025-09-07 02:00:00,Deposit,90000,Cash,North Branch,Bangalore,Success,September
+TXN02995,1057,2025-09-07 12:00:00,Deposit,87417,Cash,North Branch,Delhi,Success,September
+TXN03004,1080,2025-09-08 06:00:00,Transfer,82043,Credit Card,Main Branch,Delhi,Success,September
+TXN03010,1162,2025-09-08 18:00:00,Withdrawal,93610,Debit Card,City Branch,Hyderabad,Pending,September
+TXN03011,1158,2025-09-08 20:00:00,Withdrawal,89672,UPI,City Branch,Hyderabad,Success,September
+TXN03014,1159,2025-09-09 02:00:00,Transfer,80349,Debit Card,Main Branch,Bangalore,Success,September
+TXN03023,1109,2025-09-09 20:00:00,Transfer,78597,Net Banking,South Branch,Pune,Success,September
+TXN03030,1192,2025-09-10 10:00:00,Withdrawal,90518,Cash,City Branch,Pune,Success,September
+TXN03031,1019,2025-09-10 12:00:00,Transfer,83138,Credit Card,City Branch,Bangalore,Success,September
+TXN03034,1094,2025-09-10 18:00:00,Transfer,86361,Cash,North Branch,Mumbai,Success,September
+TXN03036,1113,2025-09-10 22:00:00,Deposit,90398,Debit Card,North Branch,Pune,Failed,September
+TXN03040,1116,2025-09-11 06:00:00,Deposit,93656,UPI,North Branch,Pune,Success,September
+TXN03041,1113,2025-09-11 08:00:00,Withdrawal,81401,UPI,City Branch,Pune,Success,September
+TXN03044,1118,2025-09-11 14:00:00,Withdrawal,75188,UPI,City Branch,Bangalore,Success,September
+TXN03053,1198,2025-09-12 08:00:00,Transfer,81231,UPI,City Branch,Mumbai,Success,September
+TXN03056,1124,2025-09-12 14:00:00,Transfer,89013,UPI,South Branch,Pune,Success,September
+TXN03057,1075,2025-09-12 16:00:00,Withdrawal,79046,Net Banking,North Branch,Delhi,Success,September
+TXN03061,1144,2025-09-13 00:00:00,Deposit,96534,Credit Card,City Branch,Bangalore,Success,September
+TXN03063,1061,2025-09-13 04:00:00,Withdrawal,86234,Net Banking,South Branch,Hyderabad,Success,September
+TXN03071,1198,2025-09-13 20:00:00,Transfer,91180,UPI,South Branch,Delhi,Pending,September
+TXN03072,1081,2025-09-13 22:00:00,Withdrawal,79934,Debit Card,North Branch,Hyderabad,Success,September
+TXN03075,1147,2025-09-14 04:00:00,Withdrawal,98306,Cash,City Branch,Bangalore,Success,September
+TXN03080,1069,2025-09-14 14:00:00,Deposit,86670,Credit Card,North Branch,Hyderabad,Success,September
+TXN03086,1074,2025-09-15 02:00:00,Withdrawal,86432,Net Banking,South Branch,Mumbai,Success,September
+TXN03087,1192,2025-09-15 04:00:00,Transfer,94705,Net Banking,South Branch,Hyderabad,Success,September
+TXN03088,1005,2025-09-15 06:00:00,Transfer,87463,Net Banking,City Branch,Bangalore,Success,September
+TXN03096,1129,2025-09-15 22:00:00,Withdrawal,81083,Cash,North Branch,Pune,Success,September
+TXN03101,1041,2025-09-16 08:00:00,Transfer,96905,Debit Card,South Branch,Pune,Failed,September
+TXN03106,1188,2025-09-16 18:00:00,Deposit,75279,Credit Card,South Branch,Mumbai,Success,September
+TXN03123,1138,2025-09-18 04:00:00,Deposit,82338,Credit Card,Main Branch,Bangalore,Success,September
+TXN03124,1080,2025-09-18 06:00:00,Deposit,75820,Cash,Main Branch,Hyderabad,Success,September
+TXN03125,1144,2025-09-18 08:00:00,Transfer,78104,Debit Card,South Branch,Mumbai,Success,September
+TXN03127,1106,2025-09-18 12:00:00,Withdrawal,81115,Debit Card,Main Branch,Pune,Success,September
+TXN03128,1070,2025-09-18 14:00:00,Deposit,94103,UPI,South Branch,Hyderabad,Success,September
+TXN03129,1044,2025-09-18 16:00:00,Deposit,89038,Cash,City Branch,Hyderabad,Success,September
+TXN03138,1021,2025-09-19 10:00:00,Transfer,79500,Debit Card,Main Branch,Mumbai,Success,September
+TXN03144,1127,2025-09-19 22:00:00,Deposit,78165,Debit Card,North Branch,Pune,Success,September
+TXN03149,1176,2025-09-20 08:00:00,Deposit,84279,Credit Card,City Branch,Delhi,Success,September
+TXN03153,1154,2025-09-20 16:00:00,Withdrawal,81590,Debit Card,Main Branch,Pune,Success,September
+TXN03155,1128,2025-09-20 20:00:00,Withdrawal,84679,Credit Card,North Branch,Hyderabad,Success,September
+TXN03160,1021,2025-09-21 06:00:00,Deposit,75938,UPI,City Branch,Pune,Success,September
+TXN03168,1115,2025-09-21 22:00:00,Deposit,86374,Net Banking,North Branch,Bangalore,Success,September
+TXN03171,1128,2025-09-22 04:00:00,Deposit,75110,Debit Card,South Branch,Mumbai,Failed,September
+TXN03172,1140,2025-09-22 06:00:00,Withdrawal,82633,UPI,South Branch,Hyderabad,Failed,September
+TXN03175,1161,2025-09-22 12:00:00,Withdrawal,75806,UPI,North Branch,Pune,Success,September
+TXN03179,1127,2025-09-22 20:00:00,Withdrawal,95852,UPI,Main Branch,Pune,Success,September
+TXN03183,1081,2025-09-23 04:00:00,Deposit,78310,UPI,City Branch,Pune,Success,September
+TXN03185,1061,2025-09-23 08:00:00,Deposit,81688,Cash,North Branch,Bangalore,Success,September
+TXN03188,1028,2025-09-23 14:00:00,Withdrawal,93549,Cash,City Branch,Bangalore,Pending,September
+TXN03191,1169,2025-09-23 20:00:00,Withdrawal,75068,Cash,South Branch,Pune,Failed,September
+TXN03193,1086,2025-09-24 00:00:00,Deposit,90105,UPI,City Branch,Pune,Failed,September
+TXN03194,1177,2025-09-24 02:00:00,Transfer,92126,UPI,North Branch,Hyderabad,Success,September
+TXN03195,1017,2025-09-24 04:00:00,Withdrawal,86220,Debit Card,South Branch,Pune,Success,September
+TXN03197,1198,2025-09-24 08:00:00,Deposit,97372,Credit Card,South Branch,Delhi,Success,September
+TXN03202,1085,2025-09-24 18:00:00,Withdrawal,88762,UPI,City Branch,Bangalore,Success,September
+TXN03204,1002,2025-09-24 22:00:00,Deposit,75800,Debit Card,Main Branch,Delhi,Success,September
+TXN03208,1066,2025-09-25 06:00:00,Withdrawal,90145,UPI,Main Branch,Hyderabad,Success,September
+TXN03211,1144,2025-09-25 12:00:00,Transfer,92745,Net Banking,Main Branch,Mumbai,Success,September
+TXN03213,1179,2025-09-25 16:00:00,Deposit,88190,Debit Card,Main Branch,Mumbai,Success,September
+TXN03217,1076,2025-09-26 00:00:00,Deposit,89440,UPI,South Branch,Mumbai,Success,September
+TXN03221,1188,2025-09-26 08:00:00,Deposit,90431,Cash,Main Branch,Delhi,Success,September
+TXN03227,1049,2025-09-26 20:00:00,Deposit,82115,UPI,South Branch,Delhi,Success,September
+TXN03232,1020,2025-09-27 06:00:00,Withdrawal,80246,Debit Card,North Branch,Bangalore,Success,September
+TXN03239,1120,2025-09-27 20:00:00,Deposit,87376,Credit Card,City Branch,Hyderabad,Success,September
+TXN03241,1116,2025-09-28 00:00:00,Withdrawal,86918,Cash,City Branch,Delhi,Failed,September
+TXN03242,1092,2025-09-28 02:00:00,Transfer,76494,Net Banking,North Branch,Mumbai,Failed,September
+TXN03245,1125,2025-09-28 08:00:00,Withdrawal,80822,Net Banking,City Branch,Pune,Success,September
+TXN03246,1168,2025-09-28 10:00:00,Transfer,99821,Net Banking,South Branch,Mumbai,Success,September
+TXN03247,1058,2025-09-28 12:00:00,Withdrawal,96830,Net Banking,Main Branch,Hyderabad,Success,September
+TXN03249,1026,2025-09-28 16:00:00,Transfer,92654,UPI,City Branch,Delhi,Success,September
+TXN03251,1191,2025-09-28 20:00:00,Deposit,90301,Credit Card,City Branch,Hyderabad,Success,September
+TXN03256,1044,2025-09-29 06:00:00,Withdrawal,87152,Cash,South Branch,Mumbai,Success,September
+TXN03257,1097,2025-09-29 08:00:00,Transfer,90309,Cash,Main Branch,Hyderabad,Success,September
+TXN03259,1006,2025-09-29 12:00:00,Deposit,92051,Cash,City Branch,Bangalore,Success,September
+TXN03262,1023,2025-09-29 18:00:00,Deposit,94959,UPI,South Branch,Bangalore,Failed,September
+TXN03263,1089,2025-09-29 20:00:00,Withdrawal,96399,Cash,South Branch,Delhi,Success,September
+TXN03270,1011,2025-09-30 10:00:00,Deposit,92119,Debit Card,Main Branch,Delhi,Success,September
+TXN03272,1074,2025-09-30 14:00:00,Withdrawal,87795,Debit Card,Main Branch,Hyderabad,Success,September
+TXN03274,1152,2025-09-30 18:00:00,Deposit,87248,Net Banking,City Branch,Pune,Success,September
+TXN03277,1085,2025-10-01 00:00:00,Deposit,84342,UPI,City Branch,Delhi,Success,October
+TXN03279,1055,2025-10-01 04:00:00,Withdrawal,90199,Net Banking,Main Branch,Bangalore,Failed,October
+TXN03281,1047,2025-10-01 08:00:00,Transfer,96305,Cash,North Branch,Bangalore,Failed,October
+TXN03285,1042,2025-10-01 16:00:00,Transfer,95090,Net Banking,City Branch,Pune,Success,October
+TXN03287,1198,2025-10-01 20:00:00,Transfer,90421,UPI,City Branch,Pune,Success,October
+TXN03292,1131,2025-10-02 06:00:00,Transfer,82194,Net Banking,Main Branch,Pune,Failed,October
+TXN03295,1027,2025-10-02 12:00:00,Withdrawal,87718,Net Banking,South Branch,Mumbai,Success,October
+TXN03297,1107,2025-10-02 16:00:00,Transfer,77978,Net Banking,South Branch,Hyderabad,Success,October
+TXN03307,1101,2025-10-03 12:00:00,Transfer,90544,Cash,Main Branch,Bangalore,Pending,October
+TXN03310,1110,2025-10-03 18:00:00,Withdrawal,93203,Credit Card,City Branch,Hyderabad,Success,October
+TXN03314,1012,2025-10-04 02:00:00,Withdrawal,87445,Credit Card,North Branch,Pune,Success,October
+TXN03318,1016,2025-10-04 10:00:00,Deposit,82120,UPI,City Branch,Pune,Success,October
+TXN03324,1158,2025-10-04 22:00:00,Transfer,84363,Credit Card,Main Branch,Mumbai,Success,October
+TXN03325,1013,2025-10-05 00:00:00,Withdrawal,98756,Net Banking,Main Branch,Pune,Success,October
+TXN03334,1025,2025-10-05 18:00:00,Transfer,84522,Credit Card,North Branch,Delhi,Success,October
+TXN03337,1196,2025-10-06 00:00:00,Deposit,99380,Debit Card,North Branch,Mumbai,Success,October
+TXN03347,1178,2025-10-06 20:00:00,Transfer,90915,Debit Card,North Branch,Hyderabad,Success,October
+TXN03361,1156,2025-10-08 00:00:00,Withdrawal,86989,Cash,Main Branch,Hyderabad,Failed,October
+TXN03368,1051,2025-10-08 14:00:00,Withdrawal,79112,Cash,North Branch,Pune,Success,October
+TXN03370,1082,2025-10-08 18:00:00,Transfer,85948,Cash,South Branch,Mumbai,Success,October
+TXN03371,1058,2025-10-08 20:00:00,Withdrawal,87431,Debit Card,North Branch,Mumbai,Success,October
+TXN03372,1075,2025-10-08 22:00:00,Deposit,78772,Cash,Main Branch,Bangalore,Pending,October
+TXN03373,1185,2025-10-09 00:00:00,Transfer,79803,Net Banking,City Branch,Hyderabad,Success,October
+TXN03385,1163,2025-10-10 00:00:00,Transfer,98135,Net Banking,South Branch,Pune,Success,October
+TXN03396,1148,2025-10-10 22:00:00,Withdrawal,93354,Cash,City Branch,Pune,Success,October
+TXN03397,1124,2025-10-11 00:00:00,Withdrawal,78513,Net Banking,North Branch,Pune,Success,October
+TXN03399,1200,2025-10-11 04:00:00,Transfer,92302,Cash,North Branch,Mumbai,Pending,October
+TXN03403,1067,2025-10-11 12:00:00,Deposit,88465,Debit Card,North Branch,Hyderabad,Success,October
+TXN03404,1004,2025-10-11 14:00:00,Transfer,85857,Cash,North Branch,Mumbai,Success,October
+TXN03414,1181,2025-10-12 10:00:00,Deposit,79910,Credit Card,South Branch,Hyderabad,Success,October
+TXN03422,1115,2025-10-13 02:00:00,Transfer,80305,Cash,City Branch,Hyderabad,Success,October
+TXN03428,1120,2025-10-13 14:00:00,Deposit,90843,Cash,South Branch,Mumbai,Success,October
+TXN03431,1142,2025-10-13 20:00:00,Withdrawal,79882,Credit Card,North Branch,Pune,Success,October
+TXN03432,1100,2025-10-13 22:00:00,Deposit,78482,Net Banking,Main Branch,Hyderabad,Success,October
+TXN03437,1030,2025-10-14 08:00:00,Transfer,78812,UPI,South Branch,Mumbai,Success,October
+TXN03438,1078,2025-10-14 10:00:00,Deposit,79182,Credit Card,North Branch,Pune,Success,October
+TXN03440,1113,2025-10-14 14:00:00,Withdrawal,82424,Credit Card,South Branch,Bangalore,Success,October
+TXN03441,1025,2025-10-14 16:00:00,Deposit,94984,Cash,South Branch,Mumbai,Success,October
+TXN03446,1102,2025-10-15 02:00:00,Withdrawal,89400,Credit Card,Main Branch,Mumbai,Success,October
+TXN03448,1176,2025-10-15 06:00:00,Transfer,98969,Debit Card,North Branch,Delhi,Success,October
+TXN03453,1170,2025-10-15 16:00:00,Withdrawal,97385,Net Banking,South Branch,Mumbai,Success,October
+TXN03454,1019,2025-10-15 18:00:00,Deposit,97523,Net Banking,North Branch,Mumbai,Success,October
+TXN03466,1120,2025-10-16 18:00:00,Withdrawal,98941,Debit Card,City Branch,Bangalore,Success,October
+TXN03474,1064,2025-10-17 10:00:00,Transfer,86082,Net Banking,City Branch,Pune,Success,October
+TXN03478,1089,2025-10-17 18:00:00,Withdrawal,99955,UPI,North Branch,Pune,Success,October
+TXN03479,1142,2025-10-17 20:00:00,Transfer,79220,Credit Card,North Branch,Pune,Success,October
+TXN03481,1187,2025-10-18 00:00:00,Transfer,99165,UPI,Main Branch,Mumbai,Success,October
+TXN03482,1078,2025-10-18 02:00:00,Deposit,78147,UPI,City Branch,Pune,Success,October
+TXN03488,1105,2025-10-18 14:00:00,Transfer,83556,UPI,North Branch,Mumbai,Success,October
+TXN03497,1062,2025-10-19 08:00:00,Transfer,75963,Net Banking,Main Branch,Bangalore,Success,October
+TXN03499,1176,2025-10-19 12:00:00,Deposit,95321,Debit Card,City Branch,Hyderabad,Success,October
+TXN03505,1050,2025-10-20 00:00:00,Withdrawal,77107,Net Banking,City Branch,Pune,Success,October
+TXN03510,1101,2025-10-20 10:00:00,Deposit,91825,Cash,Main Branch,Mumbai,Success,October
+TXN03512,1172,2025-10-20 14:00:00,Deposit,81167,Debit Card,North Branch,Hyderabad,Success,October
+TXN03513,1161,2025-10-20 16:00:00,Deposit,82308,Credit Card,South Branch,Delhi,Success,October
+TXN03515,1137,2025-10-20 20:00:00,Withdrawal,85879,Net Banking,Main Branch,Pune,Success,October
+TXN03518,1065,2025-10-21 02:00:00,Transfer,77930,Net Banking,South Branch,Mumbai,Success,October
+TXN03526,1076,2025-10-21 18:00:00,Transfer,93387,Debit Card,City Branch,Delhi,Success,October
+TXN03528,1047,2025-10-21 22:00:00,Transfer,91289,Debit Card,North Branch,Pune,Success,October
+TXN03536,1021,2025-10-22 14:00:00,Transfer,75160,Cash,Main Branch,Pune,Success,October
+TXN03538,1038,2025-10-22 18:00:00,Withdrawal,86811,Net Banking,City Branch,Delhi,Success,October
+TXN03539,1020,2025-10-22 20:00:00,Withdrawal,77950,UPI,South Branch,Pune,Success,October
+TXN03541,1179,2025-10-23 00:00:00,Deposit,97653,UPI,City Branch,Delhi,Success,October
+TXN03542,1132,2025-10-23 02:00:00,Transfer,97762,Net Banking,City Branch,Pune,Success,October
+TXN03547,1004,2025-10-23 12:00:00,Deposit,96176,UPI,City Branch,Hyderabad,Success,October
+TXN03552,1086,2025-10-23 22:00:00,Deposit,97797,Credit Card,City Branch,Pune,Success,October
+TXN03560,1087,2025-10-24 14:00:00,Withdrawal,75368,UPI,North Branch,Delhi,Success,October
+TXN03564,1145,2025-10-24 22:00:00,Deposit,86776,Cash,North Branch,Delhi,Success,October
+TXN03565,1061,2025-10-25 00:00:00,Transfer,83821,Debit Card,South Branch,Pune,Success,October
+TXN03568,1027,2025-10-25 06:00:00,Transfer,87481,Net Banking,City Branch,Delhi,Success,October
+TXN03575,1109,2025-10-25 20:00:00,Transfer,93675,Cash,North Branch,Hyderabad,Success,October
+TXN03580,1176,2025-10-26 06:00:00,Deposit,86860,Credit Card,City Branch,Pune,Success,October
+TXN03585,1189,2025-10-26 16:00:00,Deposit,95839,Net Banking,South Branch,Delhi,Success,October
+TXN03590,1136,2025-10-27 02:00:00,Withdrawal,99243,Debit Card,North Branch,Mumbai,Success,October
+TXN03603,1054,2025-10-28 04:00:00,Deposit,93533,Debit Card,South Branch,Hyderabad,Success,October
+TXN03625,1127,2025-10-30 00:00:00,Deposit,92579,UPI,South Branch,Mumbai,Success,October
+TXN03632,1076,2025-10-30 14:00:00,Deposit,99287,Cash,Main Branch,Delhi,Success,October
+TXN03637,1012,2025-10-31 00:00:00,Deposit,87738,Net Banking,City Branch,Bangalore,Success,October
+TXN03647,1174,2025-10-31 20:00:00,Deposit,95891,Credit Card,South Branch,Mumbai,Success,October
+TXN03654,1082,2025-11-01 10:00:00,Deposit,97941,Cash,Main Branch,Bangalore,Success,November
+TXN03655,1146,2025-11-01 12:00:00,Withdrawal,91493,UPI,Main Branch,Pune,Success,November
+TXN03656,1194,2025-11-01 14:00:00,Withdrawal,76315,Debit Card,North Branch,Bangalore,Success,November
+TXN03657,1068,2025-11-01 16:00:00,Transfer,95465,UPI,South Branch,Delhi,Success,November
+TXN03659,1127,2025-11-01 20:00:00,Withdrawal,93923,Debit Card,Main Branch,Bangalore,Success,November
+TXN03665,1084,2025-11-02 08:00:00,Deposit,82499,Credit Card,North Branch,Hyderabad,Failed,November
+TXN03666,1113,2025-11-02 10:00:00,Transfer,97135,Cash,City Branch,Hyderabad,Failed,November
+TXN03667,1076,2025-11-02 12:00:00,Deposit,93430,Cash,South Branch,Hyderabad,Success,November
+TXN03671,1167,2025-11-02 20:00:00,Deposit,85918,Net Banking,South Branch,Pune,Success,November
+TXN03676,1194,2025-11-03 06:00:00,Withdrawal,99342,Cash,South Branch,Hyderabad,Success,November
+TXN03682,1118,2025-11-03 18:00:00,Deposit,85882,Cash,City Branch,Delhi,Success,November
+TXN03688,1198,2025-11-04 06:00:00,Withdrawal,99530,UPI,City Branch,Pune,Success,November
+TXN03697,1040,2025-11-05 00:00:00,Withdrawal,86578,Cash,Main Branch,Bangalore,Pending,November
+TXN03698,1002,2025-11-05 02:00:00,Withdrawal,89887,Debit Card,City Branch,Hyderabad,Success,November
+TXN03700,1169,2025-11-05 06:00:00,Withdrawal,90694,Debit Card,City Branch,Hyderabad,Success,November
+TXN03707,1062,2025-11-05 20:00:00,Transfer,92610,Cash,North Branch,Delhi,Success,November
+TXN03708,1049,2025-11-05 22:00:00,Deposit,93808,Cash,North Branch,Pune,Pending,November
+TXN03709,1127,2025-11-06 00:00:00,Withdrawal,97919,UPI,City Branch,Delhi,Success,November
+TXN03717,1107,2025-11-06 16:00:00,Withdrawal,91815,Cash,South Branch,Bangalore,Success,November
+TXN03718,1146,2025-11-06 18:00:00,Transfer,93509,UPI,South Branch,Bangalore,Success,November
+TXN03722,1119,2025-11-07 02:00:00,Withdrawal,94755,Cash,City Branch,Bangalore,Success,November
+TXN03731,1195,2025-11-07 20:00:00,Withdrawal,76125,UPI,North Branch,Pune,Success,November
+TXN03732,1195,2025-11-07 22:00:00,Withdrawal,98328,UPI,South Branch,Pune,Success,November
+TXN03733,1156,2025-11-08 00:00:00,Deposit,81404,UPI,North Branch,Mumbai,Success,November
+TXN03739,1104,2025-11-08 12:00:00,Withdrawal,85769,Credit Card,North Branch,Delhi,Success,November
+TXN03741,1048,2025-11-08 16:00:00,Deposit,88506,Cash,Main Branch,Delhi,Success,November
+TXN03742,1160,2025-11-08 18:00:00,Withdrawal,90132,Cash,Main Branch,Bangalore,Pending,November
+TXN03748,1152,2025-11-09 06:00:00,Withdrawal,77188,Credit Card,City Branch,Mumbai,Success,November
+TXN03754,1007,2025-11-09 18:00:00,Transfer,76048,Debit Card,South Branch,Hyderabad,Success,November
+TXN03755,1196,2025-11-09 20:00:00,Deposit,86990,UPI,Main Branch,Mumbai,Success,November
+TXN03758,1065,2025-11-10 02:00:00,Withdrawal,83629,UPI,City Branch,Mumbai,Success,November
+TXN03759,1193,2025-11-10 04:00:00,Deposit,94318,Net Banking,North Branch,Hyderabad,Failed,November
+TXN03767,1171,2025-11-10 20:00:00,Withdrawal,95125,Credit Card,Main Branch,Delhi,Success,November
+TXN03769,1139,2025-11-11 00:00:00,Deposit,75124,Net Banking,City Branch,Delhi,Success,November
+TXN03775,1136,2025-11-11 12:00:00,Transfer,95840,Credit Card,Main Branch,Hyderabad,Success,November
+TXN03784,1109,2025-11-12 06:00:00,Withdrawal,90996,Credit Card,City Branch,Pune,Success,November
+TXN03787,1158,2025-11-12 12:00:00,Deposit,95811,UPI,Main Branch,Hyderabad,Success,November
+TXN03798,1107,2025-11-13 10:00:00,Transfer,93598,Credit Card,North Branch,Mumbai,Success,November
+TXN03806,1030,2025-11-14 02:00:00,Deposit,93878,Credit Card,City Branch,Hyderabad,Pending,November
+TXN03828,1068,2025-11-15 22:00:00,Withdrawal,80736,Debit Card,North Branch,Pune,Success,November
+TXN03833,1162,2025-11-16 08:00:00,Deposit,80502,Net Banking,Main Branch,Mumbai,Success,November
+TXN03834,1109,2025-11-16 10:00:00,Withdrawal,96108,UPI,North Branch,Delhi,Pending,November
+TXN03839,1179,2025-11-16 20:00:00,Withdrawal,75669,UPI,City Branch,Mumbai,Success,November
+TXN03842,1098,2025-11-17 02:00:00,Transfer,83124,UPI,Main Branch,Pune,Success,November
+TXN03845,1051,2025-11-17 08:00:00,Withdrawal,96067,Debit Card,South Branch,Pune,Success,November
+TXN03846,1085,2025-11-17 10:00:00,Withdrawal,89089,Debit Card,North Branch,Bangalore,Success,November
+TXN03848,1127,2025-11-17 14:00:00,Deposit,81656,Net Banking,South Branch,Mumbai,Success,November
+TXN03851,1139,2025-11-17 20:00:00,Deposit,92198,Net Banking,City Branch,Hyderabad,Success,November
+TXN03852,1103,2025-11-17 22:00:00,Transfer,90009,Debit Card,Main Branch,Pune,Success,November
+TXN03863,1179,2025-11-18 20:00:00,Transfer,93134,Cash,City Branch,Hyderabad,Failed,November
+TXN03868,1152,2025-11-19 06:00:00,Transfer,79578,Net Banking,Main Branch,Pune,Success,November
+TXN03872,1008,2025-11-19 14:00:00,Deposit,99273,Debit Card,City Branch,Hyderabad,Success,November
+TXN03877,1164,2025-11-20 00:00:00,Transfer,95942,Credit Card,City Branch,Pune,Failed,November
+TXN03890,1139,2025-11-21 02:00:00,Deposit,99568,Credit Card,City Branch,Pune,Success,November
+TXN03900,1147,2025-11-21 22:00:00,Deposit,84731,Net Banking,City Branch,Delhi,Success,November
+TXN03909,1075,2025-11-22 16:00:00,Deposit,78778,Net Banking,Main Branch,Pune,Success,November
+TXN03917,1181,2025-11-23 08:00:00,Withdrawal,77288,Credit Card,South Branch,Mumbai,Success,November
+TXN03918,1082,2025-11-23 10:00:00,Withdrawal,99376,Cash,South Branch,Delhi,Failed,November
+TXN03921,1175,2025-11-23 16:00:00,Withdrawal,89539,Net Banking,Main Branch,Hyderabad,Success,November
+TXN03922,1004,2025-11-23 18:00:00,Withdrawal,99158,Net Banking,North Branch,Pune,Failed,November
+TXN03925,1163,2025-11-24 00:00:00,Withdrawal,86755,Debit Card,North Branch,Hyderabad,Success,November
+TXN03926,1048,2025-11-24 02:00:00,Deposit,75999,UPI,Main Branch,Hyderabad,Success,November
+TXN03928,1072,2025-11-24 06:00:00,Withdrawal,97177,Net Banking,City Branch,Bangalore,Success,November
+TXN03936,1147,2025-11-24 22:00:00,Withdrawal,89244,Cash,City Branch,Delhi,Success,November
+TXN03941,1069,2025-11-25 08:00:00,Withdrawal,96807,Net Banking,Main Branch,Mumbai,Success,November
+TXN03942,1013,2025-11-25 10:00:00,Deposit,86235,Cash,South Branch,Hyderabad,Failed,November
+TXN03943,1175,2025-11-25 12:00:00,Withdrawal,82601,Cash,Main Branch,Delhi,Success,November
+TXN03953,1042,2025-11-26 08:00:00,Deposit,76539,Credit Card,City Branch,Delhi,Success,November
+TXN03962,1030,2025-11-27 02:00:00,Transfer,88778,Debit Card,South Branch,Mumbai,Success,November
+TXN03966,1019,2025-11-27 10:00:00,Deposit,77822,Net Banking,Main Branch,Mumbai,Success,November
+TXN03971,1071,2025-11-27 20:00:00,Transfer,87787,Net Banking,Main Branch,Pune,Success,November
+TXN03986,1128,2025-11-29 02:00:00,Withdrawal,95165,Debit Card,South Branch,Pune,Success,November
+TXN03987,1127,2025-11-29 04:00:00,Transfer,95898,UPI,City Branch,Bangalore,Pending,November
+TXN03988,1001,2025-11-29 06:00:00,Transfer,76916,Cash,South Branch,Bangalore,Success,November
+TXN03994,1023,2025-11-29 18:00:00,Transfer,88813,UPI,South Branch,Hyderabad,Success,November
+TXN04000,1158,2025-11-30 06:00:00,Transfer,83070,Debit Card,City Branch,Mumbai,Success,November
+TXN04007,1188,2025-11-30 20:00:00,Transfer,86061,Debit Card,Main Branch,Pune,Success,November
+TXN04015,1016,2025-12-01 12:00:00,Transfer,91045,UPI,North Branch,Hyderabad,Success,December
+TXN04016,1066,2025-12-01 14:00:00,Withdrawal,89162,UPI,Main Branch,Pune,Success,December
+TXN04018,1145,2025-12-01 18:00:00,Transfer,89101,Cash,North Branch,Hyderabad,Success,December
+TXN04019,1119,2025-12-01 20:00:00,Transfer,96591,Net Banking,Main Branch,Hyderabad,Success,December
+TXN04020,1162,2025-12-01 22:00:00,Deposit,92421,Debit Card,North Branch,Bangalore,Success,December
+TXN04021,1124,2025-12-02 00:00:00,Withdrawal,86669,UPI,North Branch,Delhi,Success,December
+TXN04031,1034,2025-12-02 20:00:00,Transfer,76092,Debit Card,North Branch,Bangalore,Failed,December
+TXN04033,1195,2025-12-03 00:00:00,Transfer,79071,Debit Card,North Branch,Bangalore,Success,December
+TXN04037,1055,2025-12-03 08:00:00,Withdrawal,92661,Debit Card,City Branch,Bangalore,Success,December
+TXN04038,1027,2025-12-03 10:00:00,Transfer,93745,Credit Card,Main Branch,Bangalore,Failed,December
+TXN04043,1145,2025-12-03 20:00:00,Deposit,87839,Net Banking,City Branch,Mumbai,Success,December
+TXN04044,1158,2025-12-03 22:00:00,Deposit,87181,Cash,Main Branch,Mumbai,Success,December
+TXN04046,1013,2025-12-04 02:00:00,Deposit,96734,Debit Card,City Branch,Pune,Success,December
+TXN04052,1025,2025-12-04 14:00:00,Withdrawal,85115,Debit Card,City Branch,Pune,Failed,December
+TXN04054,1081,2025-12-04 18:00:00,Withdrawal,84558,Net Banking,City Branch,Hyderabad,Success,December
+TXN04055,1183,2025-12-04 20:00:00,Deposit,84296,Cash,Main Branch,Pune,Success,December
+TXN04058,1190,2025-12-05 02:00:00,Withdrawal,75581,UPI,Main Branch,Bangalore,Success,December
+TXN04061,1200,2025-12-05 08:00:00,Transfer,88595,Net Banking,North Branch,Delhi,Success,December
+TXN04066,1114,2025-12-05 18:00:00,Deposit,75266,Debit Card,South Branch,Bangalore,Success,December
+TXN04068,1178,2025-12-05 22:00:00,Withdrawal,99545,Credit Card,South Branch,Pune,Success,December
+TXN04074,1022,2025-12-06 10:00:00,Transfer,80091,Net Banking,South Branch,Mumbai,Success,December
+TXN04076,1191,2025-12-06 14:00:00,Withdrawal,78448,Credit Card,City Branch,Pune,Success,December
+TXN04077,1004,2025-12-06 16:00:00,Deposit,95912,Credit Card,North Branch,Delhi,Success,December
+TXN04080,1012,2025-12-06 22:00:00,Withdrawal,78692,Net Banking,South Branch,Pune,Success,December
+TXN04082,1159,2025-12-07 02:00:00,Withdrawal,88210,Net Banking,North Branch,Bangalore,Pending,December
+TXN04084,1082,2025-12-07 06:00:00,Withdrawal,78663,Cash,City Branch,Mumbai,Success,December
+TXN04086,1127,2025-12-07 10:00:00,Withdrawal,89879,Net Banking,City Branch,Delhi,Success,December
+TXN04089,1049,2025-12-07 16:00:00,Deposit,99804,Cash,North Branch,Hyderabad,Success,December
+TXN04092,1093,2025-12-07 22:00:00,Transfer,95649,Cash,South Branch,Bangalore,Failed,December
+TXN04094,1018,2025-12-08 02:00:00,Deposit,83878,Credit Card,City Branch,Hyderabad,Success,December
+TXN04100,1008,2025-12-08 14:00:00,Withdrawal,76679,Cash,Main Branch,Delhi,Success,December
+TXN04101,1169,2025-12-08 16:00:00,Withdrawal,85489,UPI,Main Branch,Hyderabad,Success,December
+TXN04102,1134,2025-12-08 18:00:00,Transfer,85715,Cash,South Branch,Delhi,Success,December
+TXN04108,1156,2025-12-09 06:00:00,Transfer,90581,Cash,Main Branch,Hyderabad,Success,December
+TXN04111,1065,2025-12-09 12:00:00,Deposit,79033,Cash,Main Branch,Hyderabad,Success,December
+TXN04119,1100,2025-12-10 04:00:00,Transfer,80368,Net Banking,City Branch,Hyderabad,Failed,December
+TXN04121,1143,2025-12-10 08:00:00,Deposit,92547,Credit Card,Main Branch,Mumbai,Failed,December
+TXN04122,1051,2025-12-10 10:00:00,Deposit,83502,Debit Card,Main Branch,Delhi,Success,December
+TXN04134,1161,2025-12-11 10:00:00,Transfer,86939,Debit Card,City Branch,Bangalore,Failed,December
+TXN04137,1183,2025-12-11 16:00:00,Transfer,95310,Net Banking,City Branch,Hyderabad,Success,December
+TXN04146,1108,2025-12-12 10:00:00,Deposit,88525,Debit Card,City Branch,Pune,Failed,December
+TXN04151,1025,2025-12-12 20:00:00,Withdrawal,88077,Net Banking,City Branch,Mumbai,Pending,December
+TXN04155,1140,2025-12-13 04:00:00,Deposit,90345,Debit Card,Main Branch,Mumbai,Success,December
+TXN04157,1042,2025-12-13 08:00:00,Transfer,86979,Credit Card,City Branch,Hyderabad,Success,December
+TXN04160,1048,2025-12-13 14:00:00,Transfer,98680,Net Banking,South Branch,Delhi,Success,December
+TXN04161,1103,2025-12-13 16:00:00,Withdrawal,93519,UPI,Main Branch,Bangalore,Success,December
+TXN04162,1028,2025-12-13 18:00:00,Withdrawal,79699,Credit Card,City Branch,Pune,Success,December
+TXN04166,1146,2025-12-14 02:00:00,Transfer,75065,Cash,Main Branch,Delhi,Success,December
+TXN04172,1100,2025-12-14 14:00:00,Deposit,97905,Cash,South Branch,Bangalore,Pending,December
+TXN04176,1137,2025-12-14 22:00:00,Withdrawal,89823,Credit Card,North Branch,Pune,Success,December
+TXN04180,1184,2025-12-15 06:00:00,Withdrawal,98304,Cash,South Branch,Hyderabad,Success,December
+TXN04187,1008,2025-12-15 20:00:00,Deposit,89782,UPI,South Branch,Mumbai,Success,December
+TXN04188,1007,2025-12-15 22:00:00,Transfer,77438,Debit Card,South Branch,Pune,Success,December
+TXN04192,1028,2025-12-16 06:00:00,Deposit,79162,Cash,Main Branch,Mumbai,Success,December
+TXN04199,1065,2025-12-16 20:00:00,Transfer,91187,Net Banking,North Branch,Mumbai,Success,December
+TXN04206,1054,2025-12-17 10:00:00,Transfer,89507,Credit Card,South Branch,Pune,Success,December
+TXN04207,1138,2025-12-17 12:00:00,Transfer,75357,Credit Card,City Branch,Delhi,Pending,December
+TXN04214,1013,2025-12-18 02:00:00,Transfer,94323,Debit Card,City Branch,Mumbai,Success,December
+TXN04216,1102,2025-12-18 06:00:00,Deposit,78792,Net Banking,Main Branch,Mumbai,Success,December
+TXN04221,1142,2025-12-18 16:00:00,Transfer,81555,Credit Card,North Branch,Delhi,Success,December
+TXN04222,1138,2025-12-18 18:00:00,Transfer,85339,UPI,South Branch,Pune,Success,December
+TXN04232,1024,2025-12-19 14:00:00,Transfer,95964,Credit Card,City Branch,Hyderabad,Success,December
+TXN04239,1065,2025-12-20 04:00:00,Transfer,87143,Debit Card,South Branch,Hyderabad,Success,December
+TXN04242,1156,2025-12-20 10:00:00,Deposit,89442,Net Banking,Main Branch,Hyderabad,Success,December
+TXN04244,1175,2025-12-20 14:00:00,Withdrawal,86229,UPI,Main Branch,Mumbai,Success,December
+TXN04263,1126,2025-12-22 04:00:00,Transfer,76862,Debit Card,City Branch,Pune,Success,December
+TXN04265,1016,2025-12-22 08:00:00,Deposit,79048,UPI,North Branch,Pune,Success,December
+TXN04270,1051,2025-12-22 18:00:00,Transfer,97657,Debit Card,Main Branch,Bangalore,Success,December
+TXN04279,1195,2025-12-23 12:00:00,Withdrawal,80892,Net Banking,North Branch,Pune,Failed,December
+TXN04293,1056,2025-12-24 16:00:00,Withdrawal,83048,Cash,Main Branch,Mumbai,Success,December
+TXN04295,1178,2025-12-24 20:00:00,Transfer,88038,Net Banking,City Branch,Mumbai,Success,December
+TXN04296,1075,2025-12-24 22:00:00,Deposit,99646,Net Banking,Main Branch,Mumbai,Success,December
+TXN04297,1143,2025-12-25 00:00:00,Withdrawal,91353,Debit Card,South Branch,Hyderabad,Success,December
+TXN04301,1017,2025-12-25 08:00:00,Transfer,86230,Credit Card,South Branch,Mumbai,Failed,December
+TXN04308,1025,2025-12-25 22:00:00,Deposit,83460,Credit Card,Main Branch,Bangalore,Success,December
+TXN04312,1011,2025-12-26 06:00:00,Withdrawal,82204,Debit Card,South Branch,Pune,Success,December
+TXN04314,1200,2025-12-26 10:00:00,Withdrawal,87016,Cash,City Branch,Pune,Failed,December
+TXN04315,1104,2025-12-26 12:00:00,Deposit,90432,Net Banking,North Branch,Delhi,Success,December
+TXN04317,1095,2025-12-26 16:00:00,Transfer,87583,Cash,City Branch,Pune,Success,December
+TXN04319,1065,2025-12-26 20:00:00,Withdrawal,91305,UPI,City Branch,Mumbai,Success,December
+TXN04320,1049,2025-12-26 22:00:00,Deposit,97449,Debit Card,Main Branch,Bangalore,Success,December
+TXN04323,1102,2025-12-27 04:00:00,Withdrawal,88807,Credit Card,North Branch,Bangalore,Success,December
+TXN04326,1057,2025-12-27 10:00:00,Deposit,92702,UPI,Main Branch,Bangalore,Success,December
+TXN04332,1005,2025-12-27 22:00:00,Transfer,79422,UPI,City Branch,Delhi,Success,December
+TXN04333,1084,2025-12-28 00:00:00,Deposit,94919,UPI,South Branch,Delhi,Success,December
+TXN04337,1161,2025-12-28 08:00:00,Withdrawal,98547,Net Banking,North Branch,Pune,Pending,December
+TXN04340,1155,2025-12-28 14:00:00,Transfer,91694,Credit Card,North Branch,Delhi,Success,December
+TXN04341,1015,2025-12-28 16:00:00,Deposit,88381,Net Banking,North Branch,Delhi,Success,December
+TXN04350,1086,2025-12-29 10:00:00,Deposit,90910,Credit Card,Main Branch,Bangalore,Success,December
+TXN04355,1003,2025-12-29 20:00:00,Transfer,94093,Debit Card,City Branch,Pune,Success,December
+TXN04358,1008,2025-12-30 02:00:00,Deposit,83766,UPI,North Branch,Hyderabad,Success,December
+TXN04359,1172,2025-12-30 04:00:00,Withdrawal,77948,Credit Card,City Branch,Pune,Success,December
+TXN04361,1161,2025-12-30 08:00:00,Withdrawal,75387,Debit Card,South Branch,Bangalore,Success,December
+TXN04365,1011,2025-12-30 16:00:00,Transfer,84946,Debit Card,City Branch,Hyderabad,Success,December
+TXN04375,1064,2025-12-31 12:00:00,Withdrawal,96459,UPI,Main Branch,Bangalore,Failed,December
+TXN04377,1090,2025-12-31 16:00:00,Deposit,75826,Cash,Main Branch,Mumbai,Success,December
+TXN04384,1019,2026-01-01 06:00:00,Transfer,78672,Cash,City Branch,Bangalore,Success,January
+TXN04389,1134,2026-01-01 16:00:00,Deposit,81674,UPI,South Branch,Hyderabad,Success,January
+TXN04390,1004,2026-01-01 18:00:00,Withdrawal,98212,Net Banking,City Branch,Mumbai,Success,January
+TXN04392,1115,2026-01-01 22:00:00,Withdrawal,93245,Credit Card,North Branch,Hyderabad,Success,January
+TXN04395,1125,2026-01-02 04:00:00,Transfer,89706,Debit Card,City Branch,Bangalore,Pending,January
+TXN04401,1194,2026-01-02 16:00:00,Transfer,83797,Credit Card,Main Branch,Pune,Success,January
+TXN04405,1106,2026-01-03 00:00:00,Deposit,92001,UPI,North Branch,Bangalore,Pending,January
+TXN04406,1008,2026-01-03 02:00:00,Withdrawal,90824,UPI,South Branch,Mumbai,Success,January
+TXN04408,1094,2026-01-03 06:00:00,Withdrawal,88766,Cash,South Branch,Hyderabad,Success,January
+TXN04411,1039,2026-01-03 12:00:00,Transfer,84426,Debit Card,South Branch,Bangalore,Success,January
+TXN04412,1081,2026-01-03 14:00:00,Withdrawal,90460,Credit Card,South Branch,Mumbai,Success,January
+TXN04413,1187,2026-01-03 16:00:00,Transfer,99041,Debit Card,Main Branch,Mumbai,Success,January
+TXN04417,1093,2026-01-04 00:00:00,Withdrawal,99515,Debit Card,North Branch,Pune,Success,January
+TXN04421,1165,2026-01-04 08:00:00,Deposit,75775,Cash,South Branch,Delhi,Success,January
+TXN04424,1101,2026-01-04 14:00:00,Transfer,86253,Cash,North Branch,Mumbai,Success,January
+TXN04425,1156,2026-01-04 16:00:00,Deposit,93716,Cash,Main Branch,Pune,Success,January
+TXN04435,1022,2026-01-05 12:00:00,Withdrawal,98713,Debit Card,North Branch,Mumbai,Failed,January
+TXN04443,1173,2026-01-06 04:00:00,Transfer,86885,Debit Card,City Branch,Hyderabad,Success,January
+TXN04447,1155,2026-01-06 12:00:00,Withdrawal,81641,Credit Card,South Branch,Hyderabad,Success,January
+TXN04453,1071,2026-01-07 00:00:00,Deposit,91106,Cash,North Branch,Hyderabad,Success,January
+TXN04463,1090,2026-01-07 20:00:00,Withdrawal,93267,UPI,Main Branch,Mumbai,Success,January
+TXN04472,1068,2026-01-08 14:00:00,Deposit,96272,Debit Card,Main Branch,Delhi,Success,January
+TXN04476,1058,2026-01-08 22:00:00,Transfer,89561,UPI,City Branch,Hyderabad,Success,January
+TXN04477,1154,2026-01-09 00:00:00,Withdrawal,92185,Net Banking,City Branch,Mumbai,Success,January
+TXN04481,1087,2026-01-09 08:00:00,Withdrawal,89093,Cash,City Branch,Mumbai,Success,January
+TXN04483,1059,2026-01-09 12:00:00,Deposit,87059,Net Banking,South Branch,Pune,Failed,January
+TXN04484,1041,2026-01-09 14:00:00,Transfer,76154,Cash,North Branch,Pune,Success,January
+TXN04487,1122,2026-01-09 20:00:00,Transfer,97996,Cash,City Branch,Mumbai,Success,January
+TXN04494,1197,2026-01-10 10:00:00,Deposit,84843,Cash,South Branch,Delhi,Success,January
+TXN04518,1116,2026-01-12 10:00:00,Transfer,81296,Cash,City Branch,Pune,Success,January
+TXN04519,1109,2026-01-12 12:00:00,Transfer,77224,Cash,Main Branch,Hyderabad,Success,January
+TXN04532,1129,2026-01-13 14:00:00,Transfer,83108,Cash,North Branch,Bangalore,Success,January
+TXN04537,1040,2026-01-14 00:00:00,Withdrawal,75117,Net Banking,North Branch,Hyderabad,Success,January
+TXN04539,1189,2026-01-14 04:00:00,Transfer,92051,Net Banking,South Branch,Hyderabad,Success,January
+TXN04540,1164,2026-01-14 06:00:00,Withdrawal,83206,Credit Card,North Branch,Hyderabad,Success,January
+TXN04553,1095,2026-01-15 08:00:00,Deposit,87440,Debit Card,North Branch,Pune,Success,January
+TXN04555,1062,2026-01-15 12:00:00,Transfer,85311,Net Banking,South Branch,Bangalore,Success,January
+TXN04560,1070,2026-01-15 22:00:00,Withdrawal,79333,Cash,North Branch,Pune,Success,January
+TXN04568,1085,2026-01-16 14:00:00,Withdrawal,88915,Net Banking,South Branch,Mumbai,Success,January
+TXN04573,1086,2026-01-17 00:00:00,Transfer,95625,Credit Card,Main Branch,Mumbai,Success,January
+TXN04575,1196,2026-01-17 04:00:00,Deposit,91754,Credit Card,South Branch,Delhi,Success,January
+TXN04576,1076,2026-01-17 06:00:00,Deposit,89621,UPI,Main Branch,Pune,Success,January
+TXN04579,1169,2026-01-17 12:00:00,Transfer,79910,Credit Card,North Branch,Hyderabad,Success,January
+TXN04582,1087,2026-01-17 18:00:00,Withdrawal,81678,Debit Card,South Branch,Hyderabad,Success,January
+TXN04583,1058,2026-01-17 20:00:00,Deposit,97456,UPI,South Branch,Pune,Failed,January
+TXN04588,1025,2026-01-18 06:00:00,Transfer,89632,UPI,North Branch,Hyderabad,Success,January
+TXN04589,1112,2026-01-18 08:00:00,Withdrawal,94254,Net Banking,South Branch,Delhi,Success,January
+TXN04590,1155,2026-01-18 10:00:00,Transfer,77495,Debit Card,South Branch,Delhi,Success,January
+TXN04601,1149,2026-01-19 08:00:00,Deposit,93642,Credit Card,City Branch,Delhi,Success,January
+TXN04602,1200,2026-01-19 10:00:00,Transfer,96446,Net Banking,North Branch,Bangalore,Success,January
+TXN04606,1170,2026-01-19 18:00:00,Withdrawal,95167,Credit Card,Main Branch,Hyderabad,Success,January
+TXN04620,1149,2026-01-20 22:00:00,Deposit,76819,Debit Card,Main Branch,Mumbai,Success,January
+TXN04621,1101,2026-01-21 00:00:00,Transfer,86702,Debit Card,City Branch,Delhi,Success,January
+TXN04622,1102,2026-01-21 02:00:00,Withdrawal,78513,Cash,North Branch,Mumbai,Success,January
+TXN04637,1001,2026-01-22 08:00:00,Transfer,91321,Debit Card,Main Branch,Pune,Success,January
+TXN04646,1073,2026-01-23 02:00:00,Withdrawal,75233,UPI,City Branch,Delhi,Success,January
+TXN04670,1196,2026-01-25 02:00:00,Deposit,90891,Credit Card,City Branch,Hyderabad,Success,January
+TXN04677,1078,2026-01-25 16:00:00,Transfer,99699,Cash,North Branch,Bangalore,Success,January
+TXN04678,1058,2026-01-25 18:00:00,Transfer,81497,Debit Card,City Branch,Hyderabad,Success,January
+TXN04679,1033,2026-01-25 20:00:00,Deposit,79609,Net Banking,City Branch,Bangalore,Failed,January
+TXN04682,1189,2026-01-26 02:00:00,Withdrawal,82962,Debit Card,South Branch,Pune,Success,January
+TXN04695,1080,2026-01-27 04:00:00,Deposit,91807,Credit Card,North Branch,Pune,Success,January
+TXN04696,1134,2026-01-27 06:00:00,Withdrawal,91835,Debit Card,South Branch,Mumbai,Success,January
+TXN04700,1147,2026-01-27 14:00:00,Withdrawal,81547,Debit Card,Main Branch,Pune,Success,January
+TXN04702,1123,2026-01-27 18:00:00,Withdrawal,86189,Debit Card,South Branch,Bangalore,Success,January
+TXN04704,1089,2026-01-27 22:00:00,Withdrawal,89449,Debit Card,North Branch,Delhi,Success,January
+TXN04711,1120,2026-01-28 12:00:00,Withdrawal,77185,Credit Card,Main Branch,Mumbai,Success,January
+TXN04724,1072,2026-01-29 14:00:00,Deposit,87429,Credit Card,Main Branch,Hyderabad,Success,January
+TXN04725,1124,2026-01-29 16:00:00,Deposit,77898,Cash,Main Branch,Bangalore,Pending,January
+TXN04731,1133,2026-01-30 04:00:00,Withdrawal,92135,Cash,South Branch,Mumbai,Success,January
+TXN04740,1078,2026-01-30 22:00:00,Deposit,85466,Credit Card,City Branch,Bangalore,Pending,January
+TXN04743,1120,2026-01-31 04:00:00,Withdrawal,95524,Net Banking,Main Branch,Delhi,Success,January
+TXN04745,1033,2026-01-31 08:00:00,Deposit,78772,Cash,North Branch,Bangalore,Success,January
+TXN04750,1197,2026-01-31 18:00:00,Deposit,90844,Cash,South Branch,Delhi,Success,January
+TXN04753,1047,2026-02-01 00:00:00,Deposit,75128,UPI,City Branch,Pune,Pending,February
+TXN04760,1135,2026-02-01 14:00:00,Withdrawal,81411,Net Banking,City Branch,Mumbai,Success,February
+TXN04762,1014,2026-02-01 18:00:00,Deposit,78710,Credit Card,Main Branch,Bangalore,Success,February
+TXN04763,1147,2026-02-01 20:00:00,Withdrawal,80881,Cash,Main Branch,Pune,Failed,February
+TXN04766,1148,2026-02-02 02:00:00,Transfer,91572,Cash,City Branch,Mumbai,Failed,February
+TXN04768,1024,2026-02-02 06:00:00,Transfer,81319,Credit Card,North Branch,Bangalore,Success,February
+TXN04773,1136,2026-02-02 16:00:00,Withdrawal,83365,Cash,North Branch,Hyderabad,Pending,February
+TXN04777,1066,2026-02-03 00:00:00,Withdrawal,93840,Debit Card,South Branch,Pune,Success,February
+TXN04778,1006,2026-02-03 02:00:00,Deposit,75450,Net Banking,City Branch,Bangalore,Success,February
+TXN04787,1177,2026-02-03 20:00:00,Withdrawal,88341,Debit Card,Main Branch,Hyderabad,Success,February
+TXN04794,1035,2026-02-04 10:00:00,Transfer,99365,Cash,City Branch,Mumbai,Success,February
+TXN04795,1002,2026-02-04 12:00:00,Deposit,88847,Debit Card,City Branch,Delhi,Success,February
+TXN04799,1166,2026-02-04 20:00:00,Transfer,93432,Cash,South Branch,Hyderabad,Failed,February
+TXN04802,1171,2026-02-05 02:00:00,Transfer,83412,Debit Card,South Branch,Mumbai,Success,February
+TXN04804,1039,2026-02-05 06:00:00,Transfer,90986,Credit Card,City Branch,Bangalore,Success,February
+TXN04815,1158,2026-02-06 04:00:00,Transfer,97304,Debit Card,North Branch,Bangalore,Success,February
+TXN04835,1154,2026-02-07 20:00:00,Deposit,89657,Debit Card,South Branch,Bangalore,Success,February
+TXN04840,1150,2026-02-08 06:00:00,Withdrawal,89982,Debit Card,Main Branch,Delhi,Success,February
+TXN04842,1048,2026-02-08 10:00:00,Deposit,79351,Credit Card,City Branch,Pune,Success,February
+TXN04845,1022,2026-02-08 16:00:00,Withdrawal,82356,Cash,City Branch,Bangalore,Success,February
+TXN04853,1045,2026-02-09 08:00:00,Deposit,90173,Debit Card,City Branch,Mumbai,Success,February
+TXN04862,1164,2026-02-10 02:00:00,Withdrawal,84308,Credit Card,North Branch,Pune,Success,February
+TXN04878,1085,2026-02-11 10:00:00,Withdrawal,94935,Credit Card,North Branch,Hyderabad,Success,February
+TXN04883,1015,2026-02-11 20:00:00,Withdrawal,79411,Net Banking,City Branch,Mumbai,Success,February
+TXN04892,1017,2026-02-12 14:00:00,Withdrawal,95861,Debit Card,City Branch,Pune,Success,February
+TXN04897,1178,2026-02-13 00:00:00,Deposit,84683,Credit Card,North Branch,Pune,Success,February
+TXN04900,1113,2026-02-13 06:00:00,Deposit,88341,Debit Card,City Branch,Hyderabad,Success,February
+TXN04910,1034,2026-02-14 02:00:00,Transfer,76160,Debit Card,City Branch,Bangalore,Success,February
+TXN04911,1040,2026-02-14 04:00:00,Withdrawal,98733,Cash,City Branch,Hyderabad,Success,February
+TXN04918,1075,2026-02-14 18:00:00,Deposit,94685,Debit Card,North Branch,Mumbai,Success,February
+TXN04919,1016,2026-02-14 20:00:00,Transfer,75451,Cash,South Branch,Mumbai,Success,February
+TXN04922,1048,2026-02-15 02:00:00,Withdrawal,99965,Cash,City Branch,Bangalore,Success,February
+TXN04925,1038,2026-02-15 08:00:00,Withdrawal,87199,Net Banking,City Branch,Bangalore,Success,February
+TXN04926,1127,2026-02-15 10:00:00,Deposit,80839,Debit Card,North Branch,Hyderabad,Success,February
+TXN04930,1063,2026-02-15 18:00:00,Withdrawal,82767,UPI,South Branch,Mumbai,Pending,February
+TXN04933,1131,2026-02-16 00:00:00,Deposit,87880,Debit Card,Main Branch,Hyderabad,Success,February
+TXN04936,1120,2026-02-16 06:00:00,Transfer,85774,Net Banking,Main Branch,Bangalore,Success,February
+TXN04942,1107,2026-02-16 18:00:00,Transfer,78690,Debit Card,North Branch,Pune,Pending,February
+TXN04944,1039,2026-02-16 22:00:00,Transfer,79497,Debit Card,City Branch,Hyderabad,Success,February
+TXN04945,1113,2026-02-17 00:00:00,Withdrawal,77223,UPI,City Branch,Bangalore,Success,February
+TXN04947,1028,2026-02-17 04:00:00,Transfer,87311,UPI,South Branch,Pune,Success,February
+TXN04951,1137,2026-02-17 12:00:00,Deposit,83379,Cash,South Branch,Pune,Success,February
+TXN04959,1107,2026-02-18 04:00:00,Deposit,83916,Debit Card,North Branch,Mumbai,Success,February
+TXN04970,1098,2026-02-19 02:00:00,Deposit,85295,UPI,South Branch,Bangalore,Success,February
+TXN04978,1061,2026-02-19 18:00:00,Deposit,84828,Net Banking,Main Branch,Bangalore,Failed,February
+TXN04979,1107,2026-02-19 20:00:00,Deposit,89112,Credit Card,City Branch,Hyderabad,Success,February
+TXN04984,1055,2026-02-20 06:00:00,Transfer,93402,Net Banking,City Branch,Delhi,Success,February
+TXN04986,1166,2026-02-20 10:00:00,Deposit,85925,Debit Card,North Branch,Bangalore,Success,February
+TXN04987,1121,2026-02-20 12:00:00,Deposit,77166,Credit Card,South Branch,Bangalore,Success,February
+TXN04989,1102,2026-02-20 16:00:00,Transfer,93978,Debit Card,Main Branch,Hyderabad,Success,February
+TXN04996,1199,2026-02-21 06:00:00,Withdrawal,89182,Debit Card,North Branch,Bangalore,Success,February

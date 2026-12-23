@@ -45,7 +45,7 @@ The objective is to understand transaction trends, payment methods, customer act
 
 ## Dashboard
 
-![Banking Analytics Dashboard](./images/Banking_Analytics_Dashboard.png)
+![Banking Analytics Dashboard](./Images/Banking_Analytics_Dashboard.png)
 
 ## Key Performance Indicators
 - Total Transactions
